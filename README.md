@@ -7,90 +7,115 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-7%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
-[![Reference Images](https://img.shields.io/badge/Annotated%20Images-48-orange.svg)](#已收录-skills-总览)
+[![Skills Count](https://img.shields.io/badge/Skills-51%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
+[![Reference Images](https://img.shields.io/badge/Annotated%20Images-364-orange.svg)](#已收录-skills-总览)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
 </div>
 
-本仓库将 B 站优秀 AE 教程视频逐帧拆解、像素级核对真实 UI 参数，并整理成结构化的 **`SKILL.md` + 高清标注参考图**。无论是人类学习者还是 AI Agent（Claude Code / Codex / ADE / Gemini / Cursor 等），读取任意一份 Skill 即可明白**效果原理、精确参数、图层结构、易错纠偏、无插件替代方案与自动化边界**。
+本仓库将 B 站优秀 After Effects 教程视频逐帧拆解、原分辨率截帧像素级核对真实 UI 参数，整理成结构化的 **`SKILL.md` + 高清标注参考图**。无论你是人类学习者还是 AI Agent（Claude Code / Codex / ADE / Gemini / Cursor 等），读取任意一份 Skill 即可掌握**效果原理、精确参数、插件依赖标注、无插件替代方案、图层/节点拓扑、易错纠偏与供应商中立的自动化边界**。
 
-> **持续更新中**：当前首批收录 **7 个核心特效 Skill（共 48 张标注参考图）**，后续会继续补充更多 AE 实战教程（调色、运镜、转场、文字动效、3D 合成、PV 包装等）。
+> **持续更新中**：现已收录 **51 份逐帧核验实战 Skill（共 364 张高清标注图，5 份附全量 `parameter-sheet.md` 参数表）**，覆盖纯 AE 原生、Red Giant Trapcode 全家桶、Element 3D、Superluminal Stardust 节点粒子、Plexus、Fluxion、BAO Boa、AutoFill、MazeFX 与热门脚本工作流。后续仍会持续补充新视频。
+
+---
+
+## 更新摘要
+
+- **v0.2.0（2026-12-24）**：新增第二批 **44 份** After Effects 实战 Skills（316 张高清标注图 + 4 份长教程全量参数表）；全部 **51 份** Skills 统一补充顶部与步骤级 **`[需插件: ...]` / `[纯 AE 原生]`** 清晰标注；统一升级为**供应商中立 AE MCP 规范**（不写死特定 MCP 工具名，按通用桥接能力与 `ok-use → computer use → 模板/人工` 三级链描述）。
+- **v0.1.0（2026-12-24）**：首发 **7 份** 核心特效 Skills（48 张高清标注图 + 1 份参数表）。
 
 ---
 
 ## 目录
 
-- [涵盖领域](#涵盖领域)
-- [已收录 Skills 总览](#已收录-skills-总览)
+- [涵盖领域与插件分类统计](#涵盖领域与插件分类统计)
+- [已收录 Skills 总览（51 份）](#已收录-skills-总览)
 - [使用方式](#使用方式)
 - [来源致谢与提炼模型说明](#来源致谢与提炼模型说明)
-- [常见问题与自动化边界](#常见问题与自动化边界)
+- [AE MCP 兼容性、插件标注与常见问题](#ae-mcp-兼容性插件标注与常见问题)
 - [后续更新路线图](#后续更新路线图)
 - [许可协议与版权声明](#许可协议与版权声明)
 
 ---
 
-## 涵盖领域
+## 涵盖领域与插件分类统计
 
-本合集目前覆盖以下 After Effects 特效与动效方向（后续持续扩充）：
+| 领域 / 管线 | 数量 | 代表技能 | 插件要求 |
+| :--- | :-: | :--- | :--- |
+| **纯 AE 原生（零第三方插件 / 可选扩展）** | 10 | `ae-anime-fire`、`ae-cartoon-transition`、`ae-glass-slice-effect`、`ae-bw-impact-flash`、`ae-cartoon-card-character`、`ae-text-trail`、`ae-spiral-film-shatter`、`ae-stylized-audio-spectrum`、`ae-gift-box-fold`、`ae-2027-import-model-anim` | 零第三方插件（或仅可选项） |
+| **Red Giant Trapcode 系列**（Particular / Form / Mir / 3D Stroke / Starglow / EchoSpace / Shine） | 20 | `ae-infinite-fireworks`、`ae-pv-tech-transition`、`ae-mc-text-converge`、`ae-anime-op-light-rays`、`ae-mc-cartoon-map`、`ae-cartoon-bouncy-bg` 等 | 需对应 Trapcode 插件 |
+| **Element 3D 与 E3D × 粒子混合** | 11 | `ae-glass-crack-glow`、`ae-concept-line-motion`、`ae-card-dealing-anim`、`ae-text-space`、`ae-umbrella-page-flip`、`ae-e3d-particle-interaction` 等 | 需 Element 3D（部分叠加 Particular / Deep Glow） |
+| **Superluminal Stardust 节点粒子** | 6 | `ae-split-animation`、`ae-energy-flow`、`ae-flying-film-strip`、`ae-sword-stream-converge`、`ae-watery-anime-eyes`、`ae-fingerprint-transition` | 需 Stardust（节点画布为私有 UI） |
+| **专精插件与第三方脚本** | 5 | `ae-text-string-connect`（Plexus）、`ae-particle-flow`（Fluxion v1.1）、`ae-line-maze`（BAO Boa）、`ae-maze-growth-anim`（MazeFX + AutoFill）、`ae-lyric-morph-motion`（TextExploder + Super Morphings） | 需对应插件/脚本（多附原生替代） |
 
-| 方向 | 已覆盖内容 | 对应 Skill |
-| :--- | :--- | :--- |
-| **3D 材质与裂隙合成** | Element 3D 预碎模型、全反射贴图、双层 `Matte Shadow` 抠缝、放射扫光 | `ae-glass-crack-glow` |
-| **程序化 2D / 赛璐璐特效** | 纯原生分形杂色 + 阈值硬切、置换图复用、错帧层次与发光外缘 | `ae-anime-fire` |
-| **PV 漫剪转场与数据腐蚀** | 扫描遮罩联动、马赛克像素腐蚀、查找边缘线框、0/1 矩阵与图层发射器粒子 | `ae-pv-tech-transition` |
-| **3D 文字绑定与动态排版** | Plexus `Beams` 跨组连线、3D 空对象父子级控制、像素方块文字方向性汇聚 | `ae-text-string-connect`、`ae-mc-text-converge` |
-| **时间定格与空间残影** | Particular `纹理多边形` + `当前时间-冻结` 零速定格分身拖尾、OBJ 序列导入 | `ae-time-freeze-trail` |
-| **抽象概念图形与片头雕塑** | E3D 极细圆环 + 复制器阵列 + 动画引擎 `形状顺序` 线性插值 + 双层错位 | `ae-concept-line-motion` |
+*(注：部分技能同时涉及 E3D + Particular 或原生 + 可选插件，以上按主要管线归类。每份 `SKILL.md` 顶部均已用醒目标签注明是否依赖第三方插件。)*
 
 ---
 
 ## 已收录 Skills 总览
 
-> 所有技能均经过**原始分辨率截帧放大核验**，明确标注了原视频里的口播口误、录屏误操作与隐藏默认陷阱。
+### 第一批 · v0.1.0（7 份核心特效）
 
-| # | Skill（点击进入） | 效果简介 | 核心插件 / 工具 | 原视频（B站） | 时长 | 配图 |
-| :-: | :--- | :--- | :--- | :--- | :-: | :-: |
-| 1 | [`ae-glass-crack-glow`](skills/ae-glass-crack-glow/SKILL.md) | 玻璃破碎与裂缝紫粉自发光、放射光芒 | Element 3D · Deep Glow · Trapcode Shine · Curves | [【AE教程】玻璃破碎 裂缝光效](https://www.bilibili.com/video/BV1yk4y1U7no/) | `05:03` | 6 张 |
-| 2 | [`ae-anime-fire`](skills/ae-anime-fire/SKILL.md) | 纯程序化赛璐璐动漫发光火焰（含双层原生 Glow 替代） | AE 原生 + Deep Glow（可选） | [【ae教程】动漫火焰制作](https://www.bilibili.com/video/BV1b2K5e8EFm/) | `06:39` | 8 张 |
-| 3 | [`ae-pv-tech-transition`](skills/ae-pv-tech-transition/SKILL.md) | 漫剪 PV 像素腐蚀消散转场（含[`全量参数表`](skills/ae-pv-tech-transition/references/parameter-sheet.md)） | Trapcode Form · Particular · Deep Glow · 原生 | [【AE教程】漫剪PV科技感转场](https://www.bilibili.com/video/BV1LhN7e5E4z/) | `19:38` | 10 张 |
-| 4 | [`ae-text-string-connect`](skills/ae-text-string-connect/SKILL.md) | 木偶吊线 / 文字 3D 牵线联动（附原生 `createPath` 替代） | Rowbyte Plexus (3.x) | [【ae教程】文字牵线制作](https://www.bilibili.com/video/BV1oMZSBVEKE/) | `03:39` | 6 张 |
-| 5 | [`ae-time-freeze-trail`](skills/ae-time-freeze-trail/SKILL.md) | 《明日方舟》PV 风时间静止/定格残影拖尾 | Trapcode Particular · Element 3D（可替换 2D） | [【ae教程】ae时间静止拖尾效果](https://www.bilibili.com/video/BV1sijczvEKC/) | `04:45` | 6 张 |
-| 6 | [`ae-concept-line-motion`](skills/ae-concept-line-motion/SKILL.md) | 抽象概念 3D 线条流体雕塑（零外部素材） | Element 3D (2.2.3) | [【AE教程】AE制作概念线条运动](https://www.bilibili.com/video/BV1auyPzZEQJ/) | `03:22` | 6 张 |
-| 7 | [`ae-mc-text-converge`](skills/ae-mc-text-converge/SKILL.md) | Minecraft 风格像素方块文字斜向羽化汇聚 | Trapcode Form · Deep Glow 2（含原生替代） | [【AE教程】AE制作MC文字汇聚](https://www.bilibili.com/video/BV1BhCxzFEPz/) | `04:18` | 6 张 |
+| # | Skill（点击阅读） | 效果简介 | 插件类型 | 具体插件 / 效果 | B站原视频 | 时长 | 配图 |
+| :-: | :--- | :--- | :-: | :--- | :-: | :-: | :-: |
+| 1 | [`ae-glass-crack-glow`](skills/ae-glass-crack-glow/SKILL.md) | 玻璃破碎与裂缝紫粉自发光、放射光芒 | 第三方插件 | Element 3D · Deep Glow · Trapcode Shine | [BV1yk4y1U7no](https://www.bilibili.com/video/BV1yk4y1U7no/) | `05:03` | 6 张 |
+| 2 | [`ae-anime-fire`](skills/ae-anime-fire/SKILL.md) | 纯程序化赛璐璐动漫发光火焰（含双层原生 Glow 替代） | 核心原生 | 核心纯原生 · Deep Glow (可选) | [BV1b2K5e8EFm](https://www.bilibili.com/video/BV1b2K5e8EFm/) | `06:39` | 8 张 |
+| 3 | [`ae-pv-tech-transition`](skills/ae-pv-tech-transition/SKILL.md) · [`参数表`](skills/ae-pv-tech-transition/references/parameter-sheet.md) | 漫剪 PV 像素腐蚀消散转场（含全量参数表） | 第三方插件 | Trapcode Form · Particular · Deep Glow | [BV1LhN7e5E4z](https://www.bilibili.com/video/BV1LhN7e5E4z/) | `19:38` | 10 张 |
+| 4 | [`ae-text-string-connect`](skills/ae-text-string-connect/SKILL.md) | 木偶吊线 / 文字 3D 牵线联动（附原生 createPath 替代） | 第三方插件 | Rowbyte Plexus 3.x | [BV1oMZSBVEKE](https://www.bilibili.com/video/BV1oMZSBVEKE/) | `03:39` | 6 张 |
+| 5 | [`ae-time-freeze-trail`](skills/ae-time-freeze-trail/SKILL.md) | 《明日方舟》PV 风时间静止/定格残影拖尾 | 第三方插件 | Trapcode Particular · Element 3D (可选) | [BV1sijczvEKC](https://www.bilibili.com/video/BV1sijczvEKC/) | `04:45` | 6 张 |
+| 6 | [`ae-concept-line-motion`](skills/ae-concept-line-motion/SKILL.md) | 抽象概念 3D 线条流体雕塑（零外部素材） | 第三方插件 | Element 3D (2.2.3) | [BV1auyPzZEQJ](https://www.bilibili.com/video/BV1auyPzZEQJ/) | `03:22` | 6 张 |
+| 7 | [`ae-mc-text-converge`](skills/ae-mc-text-converge/SKILL.md) | Minecraft 风格像素方块文字斜向羽化汇聚 | 第三方插件 | Trapcode Form · Deep Glow 2 (可选原生 Glow) | [BV1BhCxzFEPz](https://www.bilibili.com/video/BV1BhCxzFEPz/) | `04:18` | 6 张 |
 
-### 每份 Skill 的统一内容结构
+### 第二批 · v0.2.0（44 份扩展合集）
 
-1. **来源与规格**（原视频 BV 链接、录屏 AE 版本、合成尺寸与帧率）
-2. **依赖插件与无插件替代方案**
-3. **核心原理**（先讲清数据流与为什么这样做，而非死记按钮）
-4. **合成树与图层堆叠总表**（含混合模式、轨道遮罩、时间错帧）
-5. **保姆级分步操作**（中英双语菜单路径、实测终值、明确标注 `[必做]` / `[可调]` / `[纠偏]`）
-6. **自动化 Agent 实现边界**（区分纯脚本部分与需 GUI 操作的插件私有面板）
-7. **易错点与排错表**（症状 → 原因 → 解法）
-8. **进阶玩法与验收检查清单**
+> 未能通过公开 API 自动反查到 BV 号的视频均已如实标注 `[UP主页]`，绝不编造链接；可前往 [AE胡老师空间](https://space.bilibili.com/360442264) 搜索对应标题。
 
----
-
-## 仓库目录结构
-
-```text
-aftereffects-tutorial-skills/
-├── README.md                                  # 中文主页（当前文件）
-├── README.en.md                               # English README
-├── LICENSE                                    # CC BY-NC-SA 4.0 + 原作者署名声明
-├── CHANGELOG.md                               # 版本与更新记录
-├── CONTRIBUTING.md                            # 后续新增 Skill 规范
-└── skills/
-    ├── ae-anime-fire/                         # SKILL.md + 8 images
-    ├── ae-concept-line-motion/                # SKILL.md + 6 images
-    ├── ae-glass-crack-glow/                   # SKILL.md + 6 images
-    ├── ae-mc-text-converge/                   # SKILL.md + 6 images
-    ├── ae-pv-tech-transition/                 # SKILL.md + 10 images + references/parameter-sheet.md
-    ├── ae-text-string-connect/                # SKILL.md + 6 images
-    └── ae-time-freeze-trail/                  # SKILL.md + 6 images
-```
+| # | Skill（点击阅读） | 分类 | 效果简介 | 插件标注 | 来源 | 时长 | 配图 |
+| :-: | :--- | :-: | :--- | :--- | :-: | :-: | :-: |
+| 8 | [`ae-2027-import-model-anim`](skills/ae-2027-import-model-anim/SKILL.md) | `纯原生 / 3D管线` | FBX 烘焙动画导入 AE 2027 高级 3D 与动画选项载入 | **原生** · AE 原生（需外部 FBX） | [BV1nKsE6EEzr](https://www.bilibili.com/video/BV1nKsE6EEzr/) | `03:56` | 6 张 |
+| 9 | [`ae-cartoon-transition`](skills/ae-cartoon-transition/SKILL.md) | `纯原生 / 转场` | 渐进式多条卡通转场（径向渐变驱动 Card Wipe） | **原生** · AE 原生 (Card Wipe) | [UP主页](https://space.bilibili.com/360442264) | `03:58` | 6 张 |
+| 10 | [`ae-glass-slice-effect`](skills/ae-glass-slice-effect/SKILL.md) | `纯原生 / 材质` | 长虹玻璃切片折射与动态错位抖动墙 | **原生** · AE 原生 (CC Blobbylize) | [BV17pUaztEQY](https://www.bilibili.com/video/BV17pUaztEQY/) | `03:21` | 6 张 |
+| 11 | [`ae-bw-impact-flash`](skills/ae-bw-impact-flash/SKILL.md) | `纯原生 / 风格化` | 黑白闪冲击帧与横向拉丝笔触 | **原生** · AE 原生 (CC Threshold) | [UP主页](https://space.bilibili.com/360442264) | `04:15` | 6 张 |
+| 12 | [`ae-cartoon-card-character`](skills/ae-cartoon-card-character/SKILL.md) | `纯原生 / 风格化` | 卡通立绘白边抽帧跳动背板（`time` 表达式） | **原生** · AE 原生 (Simple Choker) | [UP主页](https://space.bilibili.com/360442264) | `02:45` | 6 张 |
+| 13 | [`ae-text-trail`](skills/ae-text-trail/SKILL.md) | `纯原生 / 文字` | 3D 描边文字透视推进与 Echo 残影拖尾 | **原生** · AE 原生 (Echo) | [UP主页](https://space.bilibili.com/360442264) | `02:20` | 6 张 |
+| 14 | [`ae-spiral-film-shatter`](skills/ae-spiral-film-shatter/SKILL.md) | `纯原生 / 破碎` | 螺旋胶卷圆柱盘旋与局部玻璃碎裂（Shatter 粘性） | **原生** · AE 原生 (CC Cylinder/Shatter) | [UP主页](https://space.bilibili.com/360442264) | `06:08` | 7 张 |
+| 15 | [`ae-stylized-audio-spectrum`](skills/ae-stylized-audio-spectrum/SKILL.md) | `纯原生 / 音频` | 风格化环形透视音频频谱（3D Stroke 可选描边） | **核心原生** · 核心原生 · 3D Stroke (可选) | [UP主页](https://space.bilibili.com/360442264) | `04:10` | 6 张 |
+| 16 | [`ae-gift-box-fold`](skills/ae-gift-box-fold/SKILL.md) | `纯原生 / 3D合成` | 6 面 3D 礼盒铰链折叠疾转切换真实礼盒 | **原生+插件** · 原生折叠 + E3D (可选) | [UP主页](https://space.bilibili.com/360442264) | `07:52` | 8 张 |
+| 17 | [`ae-infinite-fireworks`](skills/ae-infinite-fireworks/SKILL.md) | `粒子 / Particular` | 单实例 4 系统无限烟花级联爆开与拖尾 | **插件** · Trapcode Particular V2027+ | [BV1cgnz6aEAo](https://www.bilibili.com/video/BV1cgnz6aEAo/) | `05:55` | 8 张 |
+| 18 | [`ae-anime-color-ribbons`](skills/ae-anime-color-ribbons/SKILL.md) | `粒子 / Particular` | 立体五色动漫彩带扭转飘带 | **插件** · Trapcode Particular | [BV1X2yozVEnQ](https://www.bilibili.com/video/BV1X2yozVEnQ/) | `04:27` | 6 张 |
+| 19 | [`ae-cartoon-bouncy-bg`](skills/ae-cartoon-bouncy-bg/SKILL.md) | `粒子 / Particular` | 卡通 Q 弹网格背景（含弹性表达式 & Start at Birth 避坑） | **插件** · Trapcode Particular (附原生替代) | [BV1pvy6z2Epv](https://www.bilibili.com/video/BV1pvy6z2Epv/) | `04:16` | 6 张 |
+| 20 | [`ae-character-space`](skills/ae-character-space/SKILL.md) | `粒子 / Particular` | 多字体 3D 字符上升空间（26 帧裁剪避坑） | **插件** · Trapcode Particular | [UP主页](https://space.bilibili.com/360442264) | `05:14` | 6 张 |
+| 21 | [`ae-heart-particle-burst`](skills/ae-heart-particle-burst/SKILL.md) | `粒子 / Particular` | 爱心粒子圆盘爆开先快后慢与延迟湍流飘散 | **插件** · Trapcode Particular · Deep Glow | [UP主页](https://space.bilibili.com/360442264) | `06:03` | 7 张 |
+| 22 | [`ae-particle-waterfall`](skills/ae-particle-waterfall/SKILL.md) | `粒子 / Particular` | 双组粒子蒙太奇拆分意境瀑布（圆环图层发射） | **插件** · Trapcode Particular | [UP主页](https://space.bilibili.com/360442264) | `08:23` | 8 张 |
+| 23 | [`ae-silky-light-ribbon`](skills/ae-silky-light-ribbon/SKILL.md) | `粒子 / Particular` | 绚丽丝光上下穿梭背景（1:10 细条精灵） | **插件** · 3D Stroke · Particular · Starglow · Deep Glow | [UP主页](https://space.bilibili.com/360442264) | `05:01` | 7 张 |
+| 24 | [`ae-glowing-speed-lines`](skills/ae-glowing-speed-lines/SKILL.md) | `粒子 / Particular` | 圆环发射锥形流光速度线与等距冲击波隧道 | **插件** · Trapcode Particular · Deep Glow (可选) | [UP主页](https://space.bilibili.com/360442264) | `06:19` | 7 张 |
+| 25 | [`ae-black-sphere-effect`](skills/ae-black-sphere-effect/SKILL.md) | `粒子 / Particular` | 黑球星盘黑洞与红白条纹吸积环（CC Flo Motion） | **插件** · Trapcode Particular + AE 原生 | [UP主页](https://space.bilibili.com/360442264) | `09:00` | 8 张 |
+| 26 | [`ae-anime-op-light-rays`](skills/ae-anime-op-light-rays/SKILL.md) · [`参数表`](skills/ae-anime-op-light-rays/references/parameter-sheet.md) | `粒子 / OP光线` | 动漫 OP 光线三镜头（光流线 / Form 星云球 / 方形光柱） | **插件** · Particular · Form · Starglow (可选) | [UP主页](https://space.bilibili.com/360442264) | `19:21` | 10 张 |
+| 27 | [`ae-anime-text-motion`](skills/ae-anime-text-motion/SKILL.md) | `粒子 / Form` | 动漫文字阵列 7×6 水波扩散与双蒙版晕染 | **插件** · Trapcode Form + AE 原生 | [UP主页](https://space.bilibili.com/360442264) | `10:11` | 8 张 |
+| 28 | [`ae-flower-sea-anim`](skills/ae-flower-sea-anim/SKILL.md) | `粒子 / Form` | 摇曳花海 3D 阵列（循环闭环 + Shading 受光） | **插件** · Trapcode Form + AE 原生 | [UP主页](https://space.bilibili.com/360442264) | `06:33` | 7 张 |
+| 29 | [`ae-cartoon-tears`](skills/ae-cartoon-tears/SKILL.md) | `粒子 / Form` | 卡通方块像素眼泪贴图驱动（附原生像素化替代） | **插件** · Trapcode Form (附原生替代) | [UP主页](https://space.bilibili.com/360442264) | `03:05` | 6 张 |
+| 30 | [`ae-mc-cartoon-map`](skills/ae-mc-cartoon-map/SKILL.md) | `3D地形 / Mir` | MC 方块风非洲卡通立体地图（高度图置换） | **插件** · Trapcode Mir 3 + AE 原生 | [BV16sxx6GEBU](https://www.bilibili.com/video/BV16sxx6GEBU/) | `04:21` | 7 张 |
+| 31 | [`ae-abstract-growth-transition`](skills/ae-abstract-growth-transition/SKILL.md) | `3D地形 / Mir` | 马赛克叠化驱动 Mir 抽象立体像素生长转场 | **插件** · Trapcode Mir 3 + AE 原生 | [UP主页](https://space.bilibili.com/360442264) | `06:41` | 8 张 |
+| 32 | [`ae-cartoon-lines`](skills/ae-cartoon-lines/SKILL.md) | `3D空间 / EchoSpace` | 强透视双眼圆环隧道（含纯原生 3D index 替代） | **插件** · Trapcode EchoSpace (附原生替代) | [UP主页](https://space.bilibili.com/360442264) | `02:47` | 6 张 |
+| 33 | [`ae-card-dealing-anim`](skills/ae-card-dealing-anim/SKILL.md) | `3D / Element 3D` | 3D 逐张发牌散牌动画（Animation Engine 形状顺序） | **插件** · Element 3D (2.2.3) | [UP主页](https://space.bilibili.com/360442264) | `04:15` | 7 张 |
+| 34 | [`ae-text-space`](skills/ae-text-space/SKILL.md) | `3D / Element 3D` | 视觉错觉空间投射文字/图片（Anamorphic 阶梯 OBJ） | **插件** · Element 3D (2.2.3) | [UP主页](https://space.bilibili.com/360442264) | `05:18` | 7 张 |
+| 35 | [`ae-stylized-scene-v1`](skills/ae-stylized-scene-v1/SKILL.md) | `3D / Element 3D` | 风格化黑白 3D 书本按人物轮廓炸开（Layer 发射） | **插件** · Element 3D · 3D Stroke | [UP主页](https://space.bilibili.com/360442264) | `06:06` | 7 张 |
+| 36 | [`ae-stylized-scene-v2`](skills/ae-stylized-scene-v2/SKILL.md) | `3D / Element 3D` | 黑白高光阈值 + 白描边 3D 心形升空阵列 | **插件** · Element 3D + AE 原生 | [UP主页](https://space.bilibili.com/360442264) | `03:17` | 6 张 |
+| 37 | [`ae-anime-mirror-character`](skills/ae-anime-mirror-character/SKILL.md) | `3D / Element 3D` | E3D 雕花圆镜多图阵列与玻璃反光叠加 | **插件** · Element 3D + AE 原生 | [UP主页](https://space.bilibili.com/360442264) | `12:00` | 8 张 |
+| 38 | [`ae-umbrella-page-flip`](skills/ae-umbrella-page-flip/SKILL.md) · [`参数表`](skills/ae-umbrella-page-flip/references/parameter-sheet.md) | `3D混合 / E3D+粒子` | 意境雨伞翻书（Force Opacity 99 + 弯曲 + 掉落星星） | **插件** · Element 3D · Trapcode Particular | [UP主页](https://space.bilibili.com/360442264) | `15:08` | 9 张 |
+| 39 | [`ae-glowing-light-lines`](skills/ae-glowing-light-lines/SKILL.md) · [`参数表`](skills/ae-glowing-light-lines/references/parameter-sheet.md) | `3D混合 / E3D+粒子` | 金色流光线条、星点与 E3D 预渲染翻飞书页 | **插件** · Particular · Element 3D · Deep Glow(可选) | [BV1NSytzUEuA](https://www.bilibili.com/video/BV1NSytzUEuA/) | `15:24` | 10 张 |
+| 40 | [`ae-anime-petal-rain`](skills/ae-anime-petal-rain/SKILL.md) | `3D混合 / E3D+粒子` | 动漫花瓣雨（E3D 预渲染 + 流体 + Deep Glow 2 色差） | **插件** · Element 3D · Particular · Deep Glow 2 | [UP主页](https://space.bilibili.com/360442264) | `04:43` | 6 张 |
+| 41 | [`ae-e3d-particle-interaction`](skills/ae-e3d-particle-interaction/SKILL.md) | `3D混合 / E3D+粒子` | E3D × Particular 真实前后穿插（Z-Buffer 深度交互） | **插件** · Element 3D · Trapcode Particular | [UP主页](https://space.bilibili.com/360442264) | `09:39` | 8 张 |
+| 42 | [`ae-split-animation`](skills/ae-split-animation/SKILL.md) | `节点粒子 / Stardust` | 翅膀分裂拖尾动画（13 节点拓扑 + 窗口产卵） | **插件** · Superluminal Stardust | [UP主页](https://space.bilibili.com/360442264) | `09:16` | 8 张 |
+| 43 | [`ae-energy-flow`](skills/ae-energy-flow/SKILL.md) | `节点粒子 / Stardust` | 路径变形能量流带（500×3000 烟雾贴图 + Deep Glow） | **插件** · Stardust · Deep Glow | [UP主页](https://space.bilibili.com/360442264) | `07:33` | 8 张 |
+| 44 | [`ae-flying-film-strip`](skills/ae-flying-film-strip/SKILL.md) | `节点粒子 / Stardust` | 3D 空间胶卷飞舞与 Replica 阵列（景深虚化） | **插件** · Superluminal Stardust | [UP主页](https://space.bilibili.com/360442264) | `11:28` | 8 张 |
+| 45 | [`ae-sword-stream-converge`](skills/ae-sword-stream-converge/SKILL.md) | `节点粒子 / Stardust` | 多重青铜剑流螺旋汇聚（路径灯序与双开定向纠偏） | **插件** · Superluminal Stardust | [UP主页](https://space.bilibili.com/360442264) | `10:31` | 8 张 |
+| 46 | [`ae-watery-anime-eyes`](skills/ae-watery-anime-eyes/SKILL.md) | `节点粒子 / Stardust` | 3D Volume 液态泪柱（IOR 1.333）+ 原生焦散合成 | **插件** · Stardust + AE 原生焦散 | [UP主页](https://space.bilibili.com/360442264) | `07:47` | 8 张 |
+| 47 | [`ae-fingerprint-transition`](skills/ae-fingerprint-transition/SKILL.md) · [`参数表`](skills/ae-fingerprint-transition/references/parameter-sheet.md) | `节点粒子 / Stardust` | 指纹转场 → 3D 档案箱群与浮现红指纹地面（12 节点） | **插件** · Element 3D · Stardust + AE 原生 | [BV1VP3x6dEqL](https://www.bilibili.com/video/BV1VP3x6dEqL/) | `22:15` | 10 张 |
+| 48 | [`ae-particle-flow`](skills/ae-particle-flow/SKILL.md) | `专精插件 / 流场` | Fluxion v1.1 遮罩矢量场曲线粒子流动（防崩实核） | **插件** · Fluxion v1.1+ (GPU) | [UP主页](https://space.bilibili.com/360442264) | `05:02` | 6 张 |
+| 49 | [`ae-line-maze`](skills/ae-line-maze/SKILL.md) | `专精插件 / 路径` | 等距箭头线条迷宫解谜动画（BAO Boa / Trim Paths 替代） | **插件** · BAO Boa (附原生替代) | [UP主页](https://space.bilibili.com/360442264) | `05:30` | 6 张 |
+| 50 | [`ae-maze-growth-anim`](skills/ae-maze-growth-anim/SKILL.md) | `专精插件 / 生长` | 双层水波电路迷宫生长（mazeFX + AutoFill 突破 5 点） | **插件/脚本** · mazeFX · AutoFill v1.1.5 | [UP主页](https://space.bilibili.com/360442264) | `07:12` | 8 张 |
+| 51 | [`ae-lyric-morph-motion`](skills/ae-lyric-morph-motion/SKILL.md) | `脚本动效 / 文字` | 歌词文字拆分变形与拖尾连线（含原生替代） | **脚本** · TextExploder · Super Morphings 1.0.2 | [UP主页](https://space.bilibili.com/360442264) | `04:16` | 6 张 |
 
 ---
 
@@ -104,13 +129,12 @@ aftereffects-tutorial-skills/
 git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 ```
 
-例如：
-- 复制某个目录如 `skills/ae-anime-fire/` 到智能体的 `skills/` 目录；
-- 或者直接把对应 `skills/<name>/SKILL.md` 路径与内容交给 Agent 阅读。
+- 按需单拷：例如只复制 `skills/ae-glass-slice-effect/` 或 `skills/ae-e3d-particle-interaction/`；
+- 批量引用：直接让智能体读取 `skills/<name>/SKILL.md` 即可。
 
 ### 2. 给人类学习者直接浏览
 
-直接在 GitHub 网页点开表格中的 `SKILL.md` 即可图文对照学习，每一步均附带放大核实过的参数面板截图和纠偏提示。
+直接在 GitHub 网页点开表格中的 `SKILL.md`（以及超长教程附带的 `parameter-sheet.md`），图文对照每一步的参数终值、混合模式、节点连线拓扑和排错提醒。
 
 ---
 
@@ -118,53 +142,58 @@ git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 
 ### 教程内容来源
 
-本仓库首批 7 份 Skills 全部提炼、核验自 B 站 UP 主 **[AE胡老师](https://space.bilibili.com/360442264)**（`https://space.bilibili.com/360442264`）公开发布的 After Effects 免费教学视频。  
-强烈推荐前往原视频一键三连支持原作者！仓库内仅整理结构化操作步骤、原理总结与教学标注截图，不包含原视频文件、商业插件安装包或付费素材。
+本仓库目前 **51 份 Skills** 全部提炼、核验自 B 站 UP 主 **[AE胡老师](https://space.bilibili.com/360442264)**（`https://space.bilibili.com/360442264`）公开发布的 After Effects 免费教学视频。  
+强烈推荐前往原视频一键三连支持原作者！本仓库仅整理结构化操作步骤、原理总结与教学标注截图，不包含原视频文件、商业插件安装包或付费素材。
 
 ### 提炼所用模型与核验流程
 
-- **主控与逐帧核验模型**：**Gemini Helium**（`gemini-helium`，ADE Agent 环境）
-- **音频逐字转写与时间轴分析**：`describe_audio` / `describe_video` 多模态分析
-- **图像处理与参数核对**：`FFmpeg` 无损分离音轨与按秒抽帧 → `Python (OpenCV / Pillow)` 拼 4×4 带时间戳联系表 → 定位关键帧后截取原始分辨率画面并裁剪放大 → 模型亲自目检逐字核对数值、色值 Hex、混合模式、轨道遮罩与下拉菜单原名 → 绘制中文标注图并二次验收。
-- **典型核验纠偏举例**：
-  - `ae-pv-tech-transition`：纠偏口播两次误说的“叠加”（实为 **`相加 / Add`**）、`0 1` 合成录屏误敲 `2`、`Form` 映射实为 `RGBA 到 RGBA`、`线性擦除` 定稿角度 `0°`。
-  - `ae-text-string-connect`：查明口播「把透明度还原」的真实操作是**取消勾选 `从顶点获取透明度`**（释放 `光束透明度 = 100.0%`）。
-  - `ae-glass-crack-glow`：纠偏模型实为 `broken_glass_03`、混合模式实为 **`相加 / Add`**。
-  - `ae-concept-line-motion`：纠偏动画引擎中文 UI 原文为 **`形状顺序`**（非“粒子顺序”），并提醒复制带世界空对象的 E3D 层前先点 **`Unlink`**。
+- **主控与逐帧核验模型**：**Gemini Helium**（`gemini-helium`，ADE Agent 环境，子代理默认 `effort="high"`）
+- **音频逐字转写与时间轴拆解**：`describe_audio` / `describe_video` 多模态分析
+- **像素级参数核验流水线**：`FFmpeg` 无损分离音轨、超长视频分段与按秒抽原帧 → `Python (OpenCV / Pillow)` 生成 4×4 带黄色时间戳联系表 → 定位关键帧后回原视频抓原分辨率画面并裁剪放大 → 模型亲自目检核对数值、色值 Hex、混合模式、轨道遮罩、节点拓扑与插件真名 → 绘制高清中文标注图并二次验收。
+- **典型核验纠偏举例（v0.1 + v0.2）**：
+  - `ae-particle-flow`：口播听感近似“flow 型”，经菜单截图核实插件真名为 **`Fluxion`**（推荐 **`v1.1`** 避开 1.0 崩溃）。
+  - `ae-black-sphere-effect`：转写误作“400×50 / 湍流环 / Bulge”，原帧实核为 **`400×1200` / `涡流管 (Vortex Tube)` / `CC Flo Motion (-1270)`**。
+  - `ae-glass-slice-effect`：口播“泡泡球”原帧确认为 AE 原生内置 **`CC Blobbylize`**。
+  - `ae-anime-petal-rain`：边缘红蓝色差并非独立插件，实为 **`Deep Glow 2 → 风格 → 色差`** 内置功能。
+  - `ae-text-space`：口播“大广角”但弹窗实选 **`200 毫米`** 长焦平面错觉，投影方式准确名为 **`平面 XY (Planar XY)`**。
+  - `ae-text-trail`：口播易误解为“从后往前”，实测 `Echo Operator` 为 **`从前至后组合 (Composite in Front)`**。
+  - `ae-pv-tech-transition` / `ae-glass-crack-glow`：混合模式口误纠正为 **`相加 (Add)`**；`ae-text-string-connect`：查明“把透明度还原”= **取消勾选 `从顶点获取透明度`**。
 
 ---
 
-## 常见问题与自动化边界
+## AE MCP 兼容性、插件标注与常见问题
 
-1. **为什么部分步骤无法 100% 仅靠 ExtendScript 自动完成？**  
-   `Element 3D` 的 `Scene Setup`（载入模型、设圆环半径、勾 `Matte Shadow`）和 `Plexus` 的 `Object Panel` / `<All Layers>` 前缀弹窗属于插件私有界面与二进制数据，普通 AE 脚本接口无法直接写入。
-2. **如果没有 `ok-use` 工具怎么办？**  
-   仓库内涉及私有面板操作的 Skill 已全部补齐**三级替代方案**：
-   1. 优先：**`ok-use`** MCP 控件操作；
-   2. 通用替代：**`computer use`** 桌面操控工具（截图/窗口快照定位控件 → 点击输入 → 重新截图核验，勿硬编码固定分辨率像素坐标）；
-   3. 兜底方案：预先准备 `.e3d` / `.aep` 模板工程，由脚本替换素材并驱动外部参数，或由人工完成这几步私有弹窗操作。
-3. **没有第三方插件（如 Deep Glow、Trapcode、Plexus）能用吗？**  
-   `ae-anime-fire`（除辉光外）、`ae-mc-text-converge`（辉光部分）、`ae-text-string-connect` 均给出了原生近似替代思路（如双层原生 `发光 Glow`、`toComp` + `createPath` 表达式）。依赖 E3D / Trapcode 粒子核心能力的 Skill 已在开头明确标出。
+1. **为什么不写死某一款 AE MCP 工具名？**  
+   不同用户的 Agent 接入 After Effects 的桥接实现各不相同（如各类开源 `ae-mcp`、ExtendScript socket/文件桥接、`AfterFX.exe -r` 命令行或无 MCP 纯人工）。本仓库全部 51 份 Skill 均采用**供应商中立的通用能力描述**：
+   - 只读探测（枚举 `app.effects` 核实插件 `matchName` 与现有合成/图层）；
+   - ExtendScript / JSX 执行（优先使用通用 `matchName` 兼容中英文 AE）；
+   - 静帧预览导出核验（前奏 / 峰值 / 收尾）；
+   - 写入前建立 Undo 组 / 工程备份。
+2. **涉及插件私有界面且没有 `ok-use` 怎么办？**  
+   所有涉及 `Element 3D Scene Setup`、`Stardust` 节点画布、`Plexus` 面板、`Particular Designer`、`Super Morphings` 等私有 UI 的 Skill 均写明了**三级退化链**：
+   1. 优先：**`ok-use`** 等控件级工具；
+   2. 通用替代：**`computer use`** 桌面操控工具（窗口快照/截图语义定位 → 点击输入 → 每步重新截图核验，不硬编码固定分辨率坐标）；
+   3. 安全兜底：预置 `.e3d` / `.aep` / `.ffx` 模板或按文档人工清单完成弹窗步骤。
+3. **怎么快速判断一份 Skill 要不要装插件？**  
+   每份 `SKILL.md` 标题正下方均设有统一标签（如 **`[纯 AE 原生 · 零第三方插件]`**、**`[核心纯 AE 原生 · 可选插件: ...]`**、**`[需插件: ...]`**、**`[需脚本: ...]`**）；第 2 批及后续新增教程还在具体操作步骤中逐条内联标出插件归属。
 4. **中文版与英文版 AE 兼容吗？**  
-   原视频录屏为中文版 AE（CC 2017 或 AE 2024+），所有文档尽量提供了**中英文双语参数对照**；新版 AE（2023+）注意轨道遮罩（Track Matte）已支持直接指定任意图层，不再强制紧邻上方。
+   原视频录屏为中文版 AE（CC 2017 / AE 2024+ / 演示提及 2027），文档尽量给出**中英文双语参数对照**。AE 2023+ 注意轨道遮罩（Track Matte）支持直接指定任意图层，不再强制紧邻上方。
 
 ---
 
 ## 后续更新路线图
 
-- [x] 首批 7 个特效 Skills（玻璃裂缝光、动漫火焰、PV 科技转场、文字牵线、时间静止拖尾、概念线条、MC 文字汇聚）
-- [ ] 持续扩充更多 AE 教程方向：
-  - [ ] 空间撕裂 / 次元斩 / 能量汇聚类 VFX
-  - [ ] 文字排版 / 粒子沙化 / 动态海报类动效
-  - [ ] PV / MAD 运镜、节奏转场与调色合成
-  - [ ] 常用无插件原生替代方案与 `.jsx` 辅助模板片段
-- [ ] 补充纯英文版 `SKILL.en.md`（按需）
+- [x] 第一批（v0.1.0）：7 份核心特效 Skills
+- [x] 第二批（v0.2.0）：44 份扩展 Skills（纯原生 / Trapcode / E3D / Stardust / 专精插件）+ 全局插件标注 + 供应商中立 AE MCP 规范
+- [ ] 补全第二批剩余视频的 B 站精确 BV 号链接
+- [ ] 持续扩充更多 AE 教程方向（调色、运镜、转场、文字动效、PV/MAD 包装）
+- [ ] 按需补充纯英文版 `SKILL.en.md` 与通用 `.jsx` 辅助模板片段
 
-欢迎通过 Issue 推荐你想看的教程或反馈参数勘误。
+欢迎通过 Issue 推荐想看的教程或反馈参数勘误 / BV 号补充。
 
 ---
 
 ## 许可协议与版权声明
 
 - 本仓库的原创结构化文档与笔记采用 **[CC BY-NC-SA 4.0](LICENSE)**（署名-非商业性使用-相同方式共享 4.0 国际）协议开源。
-- 原教程视频、讲解思路与示例工程的著作权归原作者 **[AE胡老师](https://space.bilibili.com/360442264)** 及相应权利人所有；本仓库中的界面截图裁剪仅用于教学标注与参数核对。如原作者认为存在不妥之处，请随时通过 Issue 联系，我们将第一时间处理或移除。
+- 原教程视频、讲解思路与示例工程的著作权归原作者 **[AE胡老师](https://space.bilibili.com/360442264)** 及相应权利人所有；仓库中的界面截图裁剪仅用于教学标注与参数核对。如原作者认为存在不妥之处，请随时通过 Issue 联系，我们将第一时间处理或移除。

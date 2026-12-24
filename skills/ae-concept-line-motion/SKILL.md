@@ -5,9 +5,11 @@ description: 在 After Effects 中用 Element 3D（极细圆环 + 50 复制 + �
 
 # AE 制作概念线条运动（Element 3D 极细圆环 + 动画引擎插值法）
 
+> **插件需求标注**：`[需插件: Element 3D]`（零外部素材） ｜ 分类：**第三方插件**
+
 > **原教程出处**：[【AE教程】AE制作概念线条运动](https://www.bilibili.com/video/BV1auyPzZEQJ/)（`BV1auyPzZEQJ` / `av117772549888392`，发布 2026-12-12，时长 `03:22`）｜ UP 主：**[AE胡老师](https://space.bilibili.com/360442264)**
 
-> 本效果本身不强依赖曲线插件；若当前环境装有 `ae-flow` / `ae-effect-scout`，自动化操作 AE 时建议配合使用。
+> 本效果本身不强依赖曲线插件；若当前环境装有 曲线编辑器 / 只读枚举 `app.effects`，自动化操作 AE 时建议配合使用。
 
 ## 来源与环境
 
@@ -223,15 +225,19 @@ description: 在 After Effects 中用 Element 3D（极细圆环 + 50 复制 + �
 
 ---
 
-## 自动化 Agent 实现提示（AE MCP / ExtendScript）
+## 自动化 Agent 实现提示（供应商中立 AE MCP / ExtendScript）
 
-1. **受限部分（E3D 私有场景数据）**：Element 3D 内部的 `Scene Setup`（创建 `Torus`、修改 `Ring Radius 1=1.00 / 2=0.99 / Segments=120`、复制文件夹并设为 Group 2）保存在插件私有二进制块中，**无法通过纯 ExtendScript `ADBE Effect Parade` 直接创建几何体**。
-   - 推荐策略：**优先准备一个仅包含“Group 1 + Group 2 极细圆环（默认白材质）”的 `.e3d` 场景预设或 `.aep` 模板**；若必须零模板全自动新建，则需要通过 GUI 自动化（如 `ok-use`；若环境没有 `ok-use`，改用 **`computer use`** 桌面操控工具：截图定位 → 点击/输入 → 重新截图核验，勿硬编码固定像素坐标）打开 `Scene Setup` 完成创建圆环与 Group 2 复制。
-2. **完全可脚本化部分**：一旦场景里已有 Group 1 与 Group 2 的极细圆环，其余**全部关键参数都在 AE 效果控件中**，可通过 ExtendScript / `ae_exec` 读写 `matchName` 与属性：
+1. **通用 AE 桥接能力要求（不绑定特定 MCP 工具名）**：只读探测当前 AE 的 `app.effects`（查询 `VIDEOCOPILOT` / `Element 3D` 真实 `matchName` 与属性名）、执行 ExtendScript / JSX 脚本、导出前/中/后静帧核验，并在写入前建立 Undo 组或工程备份。
+2. **受限部分（E3D 私有场景数据）**：Element 3D 内部的 `Scene Setup`（创建 `Torus`、修改 `Ring Radius 1=1.00 / 2=0.99 / Segments=120`、复制文件夹并设为 Group 2）保存在插件私有二进制块中，**无法通过纯 ExtendScript `ADBE Effect Parade` 直接创建几何体**。
+   - **三级 GUI 退化链**：
+     - **方案 A（如有 `ok-use` 等控件级工具）**：打开 `Scene Setup`，语义定位控件完成圆环创建、半径/分段设置与 Group 2 复制；
+     - **方案 B（通用替代：`computer use` 桌面操控工具）**：截图/窗口快照定位按钮与输入框 → 点击/输入 → 重新截图核验，勿硬编码固定分辨率像素坐标；
+     - **方案 C（无 GUI 控制工具兜底）**：优先准备包含「Group 1 + Group 2 极细圆环（默认白材质）」的 `.e3d` 预设或 `.aep` 模板，或输出人工点击清单请用户完成 `Scene Setup` 这几步。
+3. **完全可脚本化部分**：一旦场景里已有 Group 1 与 Group 2 的极细圆环，其余**全部关键参数都在 AE 效果控件中**，可通过任何支持 ExtendScript 的 AE 桥接接口读写 `matchName` 与属性：
    - Group 1：`粒子数量 = 50`、`X 大小 = 1.8`、`变形 → 启用 = true`、`扭曲 → 启用 = true`、`扭曲 X = 35`
    - Group 2：同步写入相同 `粒子数量 / X 大小 / 扭曲`，再独立写 `粒子大小 = 17.6`、`X/Y/Z 旋转粒子 = [131, 72, 36]`
    - 动画引擎：`启用 = true`、`开始群组 = 1`、`结束群组 = 2`、`动画类型 = Shape Order (形状顺序)`、`动画 = 50`、`缓解类型 = Off (关闭)`
-   - 注意：**不要猜中文版属性的内部索引/字符串**；添加 `VIDEOCOPILOT 3DArray`（先用 `ae-effect-scout` 扫全实例获取真实 `matchName`）后，枚举属性树核实 `Copy/Paste`、`形状顺序`、`关闭` 对应的枚举整数值再写入。
+   - 注意：**不要猜中文版属性的内部索引/字符串**；添加 `Element 3D`（先扫全实例 `app.effects` 获取真实 `matchName`）后，枚举属性树核实 `Copy/Paste`、`形状顺序`、`关闭` 对应的枚举整数值再写入。
    - `Create World Transform Null` 是按钮触发动作，脚本中可直接新建 3D 空对象并手动给 `中心缩放 / 中心旋转 / 中心位置` 写表达式绑定，避免点击按钮。
 
 ---
@@ -253,7 +259,7 @@ description: 在 After Effects 中用 Element 3D（极细圆环 + 50 复制 + �
 
 ## 进阶玩法（教程参考片风格的延伸）
 
-1. **让线条真正“流动”起来**：给 Group 2 的 `X/Y/Z 旋转粒子` 或 Group 1 的 `变形 → 扭曲 → 相位 X` 打关键帧，配合 `中心变换空对象` 慢速旋转，即可做出无缝循环的流体运动；需要卡拍感时再配合 `ae-flow` 读取 `mx.flow` 曲线写缓动。
+1. **让线条真正“流动”起来**：给 Group 2 的 `X/Y/Z 旋转粒子` 或 Group 1 的 `变形 → 扭曲 → 相位 X` 打关键帧，配合 `中心变换空对象` 慢速旋转，即可做出无缝循环的流体运动；需要卡拍感时可自行用曲线编辑器或 `KeyframeEase` 写缓动。
 2. **光感与质感升级（对齐参考片 `00:12`）**：
    - 在 E3D 材质中改用带自发光（Illumination）或微弱渐变的材质，或叠加 **`Deep Glow`** / 原生 `发光`（半径偏大、曝光柔和）；
    - 开启摄像机 **`启用景深` (Depth of Field)** 营造前后虚实空间感；

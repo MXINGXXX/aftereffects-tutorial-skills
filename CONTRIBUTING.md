@@ -19,4 +19,5 @@ skills/
 - [ ] Parameters are **pixel-verified** against the original video frames (explicitly note narration slips or UI differences).
 - [ ] All image links use relative paths (`images/...`) with zero broken or unused images.
 - [ ] Zero personal local file paths (`C:\Users\...`, `D:\...`, `E:\...`) or secrets.
-- [ ] Plugin private-panel steps document the fallback chain: scriptable parts vs `ok-use` / `computer use` GUI control vs template/manual fallback.
+- [ ] Plugin private-panel steps document the fallback chain: vendor-neutral AE MCP / ExtendScript (no hardcoded MCP tool names, prefer `matchName`) vs `ok-use` / `computer use` GUI control vs template/manual fallback.
+- [ ] Explicit plugin requirement badge at the top (`[纯 AE 原生]` / `[需插件: ...]`) and inline step tags where third-party plugins are used.

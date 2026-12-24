@@ -5,9 +5,11 @@ description: 在 After Effects 中用 Trapcode Form 制作 Minecraft（MC）风�
 
 # AE 制作 MC 风格像素文字汇聚（Trapcode Form）
 
+> **插件需求标注**：`[需插件: Trapcode Form + Deep Glow 2]`（辉光附原生双层 Glow 替代；`线性擦除` 为 `[AE原生]`） ｜ 分类：**第三方插件**
+
 > **原教程出处**：[【AE教程】AE制作MC文字汇聚](https://www.bilibili.com/video/BV1BhCxzFEPz/)（`BV1BhCxzFEPz` / `av117766208167833`，发布 2026-12-11，时长 `04:18`）｜ UP 主：**[AE胡老师](https://space.bilibili.com/360442264)**
 
-> **自动化提示**：若当前环境装有 `ae-flow` / `ae-effect-scout`，修改 AE 工程或写 ExtendScript 前建议配合使用；否则直接按本文步骤与参数操作即可。
+> **自动化提示**：若当前环境装有 曲线编辑器 / 只读枚举 `app.effects`，修改 AE 工程或写 ExtendScript 前建议配合使用；否则直接按本文步骤与参数操作即可。
 
 ---
 
@@ -214,13 +216,14 @@ description: 在 After Effects 中用 Trapcode Form 制作 Minecraft（MC）风�
 
 ---
 
-## 6. 自动化 Agent 实现提示（ExtendScript / JSX）
+## 6. 自动化 Agent 实现提示（供应商中立 AE MCP / ExtendScript）
 
-如果通过 AE MCP `ae_exec` 自动化搭建此工程，注意以下要点：
-1. **不要直接猜 `Form` 的中文或英文 `matchName`/子属性序号**（不同版本的 Trapcode Form 内部属性树差异较大）；添加前先按 `ae-effect-scout` 扫描 `app.effects` 查出本机实际 `Form` 与 `Deep Glow` 的 `matchName`，添加后遍历读取真实参数名再写值。
+如果通过任意支持 ExtendScript 的 AE 桥接工具 / AE MCP（不绑定特定工具名）自动化搭建此工程，注意以下要点：
+1. **不要直接猜 `Form` 的中文或英文 `matchName`/子属性序号**（不同版本的 Trapcode Form 内部属性树差异较大）；添加前先只读枚举 `app.effects` 查出本机实际 `Form` 与 `Deep Glow 2` 的 `matchName`，添加后遍历读取真实参数名再写值，写入前先建 Undo 组或工程备份。
 2. **原生层与效果可稳定脚本创建**：主合成 `1920×1080`、文本层、`moveToNewComp`（`layers.precompose([idx], "AE LAOHU 合成 1", true)` 第三个参数 **`true` 对应「将所有属性移动到新合成」**！）、等大纯色层（直接按 `comp.width, comp.height` 创建即可绕过 `1080×1080` 陷阱）、`35mm` 双节点摄像机、`过渡方向` 合成的黑白纯色层与 `ADBE Linear Wipe`（`过渡完成` `100 → 0`、`擦除角度` `-48`、`羽化` `205`）都可以 100% 稳定生成。
-3. **关键帧缓动**：用 `ae-flow` 读取曲线或用 `KeyframeEase` 给 `过渡完成` 写缓入缓出（如需严格复刻原视频，则保持 `LINEAR` 线性插值）。
-4. **隐藏源层**：生成完毕后确认 `AE LAOHU 合成 1.enabled = false` 与 `过渡方向.enabled = false`，并在 `0%`、`40%`、`80%`、`100%` 四个进度点抽帧预览验收（防止贴图未生效导致满屏方块或纯黑）。
+3. **关键帧缓动**：若需平滑落位，可用 `KeyframeEase` 给 `过渡完成` 写缓入缓出（或配合自己的曲线预设库；如需严格复刻原视频，则保持 `LINEAR` 线性插值）。
+4. **隐藏源层与抽帧核验**：生成完毕后确认 `AE LAOHU 合成 1.enabled = false` 与 `过渡方向.enabled = false`，并在 `0%`、`40%`、`80%`、`100%` 四个进度点导出静帧预览验收（防止贴图未生效导致满屏方块或纯黑）。
+5. **私有面板/下拉项三级 GUI 退化链**：若某版 `Form` 的图层贴图下拉或 `Deep Glow 2` 个别选项无法通过脚本属性直接写入，按 **`ok-use` 控件操作 → `computer use` 桌面操控（截图定位、语义点击、每步重截图、不硬编码固定分辨率像素坐标）→ 预置 `.aep`/`.ffx` 模板或人工点击清单** 依次降级。
 
 ---
 

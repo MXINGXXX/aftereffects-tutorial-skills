@@ -5,6 +5,8 @@ description: 在 Adobe After Effects 中用 Element 3D 制作玻璃破碎并从�
 
 # AE 玻璃破碎 · 裂缝光效（双 E3D 层 Matte Shadow 抠缝法）
 
+> **插件需求标注**：`[需插件: Element 3D + Deep Glow + Trapcode Shine]`（`曲线` 为 `[AE原生]`） ｜ 分类：**第三方插件**
+
 > **原教程出处**：[【AE教程】玻璃破碎 裂缝光效](https://www.bilibili.com/video/BV1yk4y1U7no/)（`BV1yk4y1U7no` / `av751668936`，发布 2024-01-23，时长 `05:03`）｜ UP 主：**[AE胡老师](https://space.bilibili.com/360442264)**
 
 > **来源信息**
@@ -18,7 +20,7 @@ description: 在 Adobe After Effects 中用 Element 3D 制作玻璃破碎并从�
 ## 0. 开工前必读与插件依赖
 
 ### 跨项目 AE 规范提醒
-若当前智能体环境装有 `ae-flow` / `ae-effect-scout`，实际操作 AE 工程前建议先配合读取；未安装时可直接按本技能的图层架构、参数与步骤执行。
+本技能不绑定特定 AE MCP 工具名；若使用自动化桥接工具，建议先只读枚举 `app.effects` 与合成图层，写入前建 Undo 组/备份。
 
 ### 依赖插件与素材
 | 类别 | 名称 | 必选 / 可选 | 作用与说明 |
@@ -173,8 +175,8 @@ description: 在 Adobe After Effects 中用 Element 3D 制作玻璃破碎并从�
 
 - **AE 可自动化部分**：新建合成、导入图片、创建纯色层、添加 `Element` / `Deep Glow` / `Shine` / `Curves` 效果、设置自定义纹理贴图 `图层 1`、调节 `物理环境` 与 `群组 1 → 多物体` 关键帧、创建摄像机、设置上层混合模式为 `BlendingMode.ADD`（`相加`）、设置 `Deep Glow` 与 `Shine` 参数及 `Curves`。
 - **关键限制（不可绕过）**：**Element 3D 的 Scene Setup 私有界面**（载入 `broken_glass_03`、拖拽 `Chrome` / `Bright_Light`、配置漫反射与反射率纹理槽、新建平面并设为 `组 2`、勾选 `Matte Shadow`）**无法仅靠 AE ExtendScript 普通属性树完成**，也不能用模糊/纯色/白闪冒充。
-  - 若需自动化执行，须通过 `ok-use`（无 `ok-use` 时改用 **`computer use`** 桌面操控工具：截图定位控件 → 点击/输入 → 重新截图核验）进入 Element 3D `Scene Setup` 私有面板完成场景搭建，或预先准备保存好的 `.e3d` 场景预设/模板工程（`aep`）再通过脚本替换贴图图层与驱动参数。
-  - 本技能撰写时未连接 AE 实例，所有效果显示名与参数名均取自原教程录屏 `AE CC 2017 中文版`；在新版英文/中文 AE 中执行时，须先通过 `ae-effect-scout` 扫描 `app.effects` 核实真实 `matchName` 与插件是否授权（如未装 `Deep Glow` 或 `Shine`，须先告知用户限制，再确认替代方案）。
+  - 若需自动化执行，按三级 GUI 退化链执行：**方案 A（`ok-use` 等控件工具）→ 方案 B（`computer use` 桌面操控：截图定位控件 → 点击/输入 → 重新截图核验，勿硬编码像素坐标）→ 方案 C（预置 `.e3d`/`.aep` 模板或人工点击清单）**进入 Element 3D `Scene Setup` 私有面板完成场景搭建，再通过脚本替换贴图图层与驱动参数。
+  - **供应商中立 AE MCP 边界**：不绑定特定工具名；在新版英文/中文 AE 中执行时，先只读枚举 `app.effects` 核实真实 `matchName` 与插件授权（如未装 `Deep Glow` 或 `Shine`，先告知用户限制再确认替代方案），写入前建 Undo 组/备份，完成后导出前/中/后静帧核验。
 
 ---
 

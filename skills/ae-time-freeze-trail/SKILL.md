@@ -5,9 +5,11 @@ description: 在 After Effects 中用 Trapcode Particular「纹理多边形 + �
 
 # AE 时间静止/定格残影拖尾（Element 3D + Trapcode Particular）
 
+> **插件需求标注**：`[需插件: Trapcode Particular + Element 3D(可选)]`（E3D 仅用于生成源动画，可用 2D 透明合成替代） ｜ 分类：**第三方插件**
+
 > **原教程出处**：[【ae教程】ae时间静止拖尾效果](https://www.bilibili.com/video/BV1sijczvEKC/)（`BV1sijczvEKC` / `av114407996659421`，发布 2025-04-27，时长 `04:45`）｜ UP 主：**[AE胡老师](https://space.bilibili.com/360442264)**
 
-> 如通过 AE MCP / ExtendScript 操作工程（装有 `ae-flow` 可配合使用），本教程核心是 **「零速度原地发射 + 全幅源合成透明快照 + 当前时间-冻结采样」**，不需要给发射器绑路径，轨迹完全由源合成内部动画驱动。
+> 如通过 AE MCP / ExtendScript 操作工程（不绑定特定 AE MCP 工具名），本教程核心是 **「零速度原地发射 + 全幅源合成透明快照 + 当前时间-冻结采样」**，不需要给发射器绑路径，轨迹完全由源合成内部动画驱动。
 
 ## 来源与环境
 
@@ -193,11 +195,11 @@ description: 在 After Effects 中用 Trapcode Particular「纹理多边形 + �
 
 ---
 
-## 自动化 / 脚本实现提示（AE MCP）
+## 自动化 / 脚本实现提示（供应商中立 AE MCP）
 
-1. **建合成与纯色**：可用 ExtendScript 自动创建 `合成 1`（源）与 `合成 3`（主），注意两者宽高、帧率严格一致（`1920×1080`, `25fps`）。
-2. **E3D 导入 OBJ 序列限制**：Element 3D 的 `Scene Setup`、OBJ 序列加载、`Physical → Plastic_White` 赋材质均在私有 UI 弹窗内完成，无法靠 ExtendScript 直接写入，需通过 GUI 自动化工具操作（如 `ok-use`，或无 `ok-use` 时使用 **`computer use`** 桌面操控：截图定位 → 点击/输入 → 复核；若两者均无则改用预设模板或人工完成导入）；**若用 2D 图层/PNG 序列/形状动画替代 `合成 1`，则整条流程可 100% 由 JSX 自动完成！**
-3. **Particular 属性写入**：添加 `tc Particular`（先通过 `ae-effect-scout` 扫描确认本机真实 `matchName` 和中英文显示名，避免猜属性序号），通过 JSX 设置：
+1. **建合成与纯色**：可用任意支持 ExtendScript 的 AE 桥接能力（不绑定特定工具名）自动创建 `合成 1`（源）与 `合成 3`（主），写入前建 Undo 组/备份，注意两者宽高、帧率严格一致（`1920×1080`, `25fps`）。
+2. **E3D 导入 OBJ 序列限制**：Element 3D 的 `Scene Setup`、OBJ 序列加载、`Physical → Plastic_White` 赋材质均在私有 UI 弹窗内完成，无法靠 ExtendScript 直接写入，按三级 GUI 退化链执行：**`ok-use` → `computer use`（截图定位 → 点击/输入 → 复核，勿硬编码像素坐标）→ 预置 `.e3d`/`.aep` 模板或人工清单**；**若用 2D 图层/PNG 序列/形状动画替代 `合成 1`，则整条流程可 100% 由 JSX 自动完成！**
+3. **Particular 属性写入**：添加 `Trapcode Particular` 前先只读枚举 `app.effects` 确认本机真实 `matchName` 和中英文显示名（避免猜属性序号），再通过 JSX 设置：
    - 发射器：`Emitter Type = Point`、`Particles/sec = 3~10`、`Velocity = 0`、`Position = [comp.width/2, comp.height/2, 0]`
    - 粒子：`Life [sec] = 10`、`Particle Type = Textured Polygon`、`Texture Layer = 源合成图层`、`Time Sampling = Current Time - Freeze`（通常为下拉最后一项，具体枚举索引以实机回读为准）、`Size ≈ 700~800`
    - 设置纹理图层前关闭源合成层 `collapseTransformation = false` 和 `enabled = false`（隐藏眼睛）。

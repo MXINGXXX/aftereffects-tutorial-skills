@@ -5,6 +5,8 @@ description: 在 After Effects 中制作漫剪 PV 科技感像素腐蚀消散转
 
 # AE 漫剪 PV 科技感腐蚀消散转场
 
+> **插件需求标注**：`[需插件: Trapcode Form + Trapcode Particular + Deep Glow]`（遮罩/马赛克/查找边缘/提取/线性擦除为 `[AE原生]`） ｜ 分类：**第三方插件 + 原生**
+
 > **原教程出处**：[【AE教程】漫剪PV科技感转场](https://www.bilibili.com/video/BV1LhN7e5E4z/)（`BV1LhN7e5E4z` / `av113954877673549`，发布 2025-02-06，时长 `19:38`）｜ UP 主：**[AE胡老师](https://space.bilibili.com/360442264)**
 
 把一张带透明通道的角色/物体 PNG 拆成 **4 个完全同步的视觉层**，全部由**同一套动态扫描遮罩**驱动，实现「前沿咬出横扁方块 → 冰蓝线框发亮 → 0/1 数字矩阵随机跳动 → 发光粒子向右上方飘散 → 人物被吞噬消失」的科技感转场。
@@ -28,7 +30,7 @@ description: 在 After Effects 中制作漫剪 PV 科技感像素腐蚀消散转
 | 第三方插件 | **Plugin Everything Deep Glow** | 给 0/1 数字、线框、粒子统一染冰蓝 `#3FAAD6` 辉光 | 可用原生 `发光 (Glow)` 双层叠加大半径 + `色调 (Tint)`，质感较平 |
 | 原生效果 | 毛边、湍流置换、分形杂色、马赛克、填充、线性擦除、查找边缘 | 全部核心遮罩与线框均由 AE 原生完成 | 无需替代 |
 
-> **自动化前置规则**：若通过 AE MCP 搭建，按 `ae-flow` 与 `ae-effect-scout` 约定先读全当前 AE 实例的 `app.effects` 核对真实 `matchName` 与插件可用性，不要盲猜参数序号。
+> **自动化前置规则**：若通过任意支持 ExtendScript 的 AE 桥接工具 / AE MCP 搭建，先只读枚举当前 AE 实例的 `app.effects` 核对真实 `matchName` 与插件可用性，不要盲猜参数序号。
 
 ## 核心原理与合成依赖树
 
@@ -253,11 +255,13 @@ L3 主合成:      └───────────────────�
 
 ---
 
-## 自动化 Agent 实现提示（AE MCP / ExtendScript）
+## 自动化 Agent 实现提示（供应商中立 AE MCP / ExtendScript）
 
+- **不绑定特定 MCP 工具名**：使用任意具备「只读枚举 `app.effects` / 层树 + ExtendScript 执行 + 静帧预览 + Undo 组备份」能力的 AE 桥接工具即可。
 - **按依赖序 L0 → L1 → L2 → L3 建合成**：先把所有子合成的 `width/height/frameRate/duration` 对齐 `1920×1080 / 25fps / 15s`（仅 `0 1` 为 `200×200 / 2s`），再做预合成与引用。
 - **不要跳过 `precompose()`**：给白条加毛边前、给 `蒙版区域` 加分形杂色给 Form 采样前、把 `粒子出生用` 喂给 Particular 前，都必须以 `moveAllAttributes = true`（“移动所有属性”）执行预合成。
 - **用 `app.effects` 核实插件 `matchName`**：`ADBE *` 原生效果可直接添加；`Trapcode Form / Particular` 与 `Deep Glow` 先扫实例确认精确 `matchName` 及中文版属性名，再按参数表逐项读写回读校验。
+- **私有 UI/下拉项三级 GUI 退化链**：若遇到 `Form` 图层映射或 `Particular` 弹窗等无法纯脚本写入的控件，按 **`ok-use` → `computer use`（截图语义定位、每步重截图、不硬编码坐标）→ 预置 `.aep`/`.ffx` 模板或人工点击清单** 依次降级。
 - **用表达式替代演化的手 K 帧（可选更灵活）**：分形杂色 `演化` 与 `湍流置换` 演化可直接写 `time * 120`；线性擦除与白条位置保留原生可编辑关键帧方便剪辑师卡拍微调。
 - **抽帧质检点**：不要只看第 0 帧！固定抽取 **前奏（0.5s）/ 中段峰值（2.0s–2.5s，检查 0/1、线框、马赛克、粒子是否齐聚一处）/ 收尾（4.5s，确认人物完全退去、只留余辉粒子飘散）** 三帧验证。
 

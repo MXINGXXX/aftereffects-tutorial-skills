@@ -5,6 +5,8 @@ description: 在 Adobe After Effects 中纯程序化制作赛璐璐/动漫风格
 
 # AE 动漫火焰制作（纯程序化赛璐璐风格）
 
+> **插件需求标注**：`[核心纯 AE 原生 · 可选插件: Deep Glow]`（内置双层原生 `Glow` 替代方案） ｜ 分类：**核心纯原生**
+
 > **原教程出处**：[【ae教程】动漫火焰制作](https://www.bilibili.com/video/BV1b2K5e8EFm/)（`BV1b2K5e8EFm` / `av113989539405805`，发布 2025-02-12，时长 `06:39`）｜ UP 主：**[AE胡老师](https://space.bilibili.com/360442264)**
 
 本 Skill 完整还原 UP 主「AE老胡」《【ae教程】动漫火焰制作》的工程结构、全部图层顺序、轨道遮罩关系、逐像素核实的精确效果参数及色值。**除最终辉光外 100% 为 AE 原生效果**，任何人工操作者或 AE MCP / ExtendScript 自动化智能体均可零歧义复现。
@@ -290,9 +292,9 @@ description: 在 Adobe After Effects 中纯程序化制作赛璐璐/动漫风格
 
 ---
 
-## 给自动化 Agent（AE MCP / ExtendScript）的实现提示
+## 给自动化 Agent（供应商中立 AE MCP / ExtendScript）的实现提示
 
-1. **本效果全程可纯 ExtendScript 自动搭建**（若环境装有 `ae-flow` 可配合使用），无需手动绘制复杂贴图（火焰底形用 `MaskPropertyGroup` 写入贝塞尔 `Shape` 顶点/切线即可）。
+1. **本效果全程可纯 ExtendScript 自动搭建**（不绑定特定 MCP 工具名：通过任意支持 ExtendScript 的 AE 桥接能力执行，写入前建 Undo 组/备份，完成后导出前/中/后静帧核验；无 MCP 环境可用 `ok-use` → `computer use`（截图定位、每步重截图、不硬编码坐标）→ 人工照表操作）。火焰底形用 `MaskPropertyGroup` 写入贝塞尔 `Shape` 顶点/切线即可。
 2. **关键原生效果 `matchName` 清单**：
    - 毛边：`ADBE Roughen Edges`
    - 湍流置换：`ADBE Turbulent Displace`

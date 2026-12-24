@@ -2,6 +2,22 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.2.0] - 2026-12-24
+
+Added **44** new pixel-verified After Effects tutorial Skills (316 annotated images + 4 extended `parameter-sheet.md` references), bringing the collection to **51 Skills / 364 annotated images**.
+
+### Added (Batch 2 — 44 Skills)
+- **Pure AE Native / Built-in CC (8)**: `ae-2027-import-model-anim`, `ae-cartoon-transition`, `ae-glass-slice-effect`, `ae-bw-impact-flash`, `ae-cartoon-card-character`, `ae-text-trail`, `ae-spiral-film-shatter`, `ae-stylized-audio-spectrum` (+ `ae-gift-box-fold` native 6-face fold with optional E3D)
+- **Trapcode Particular / Form / Mir / EchoSpace (16)**: `ae-infinite-fireworks`, `ae-anime-color-ribbons`, `ae-cartoon-bouncy-bg`, `ae-character-space`, `ae-heart-particle-burst`, `ae-particle-waterfall`, `ae-silky-light-ribbon`, `ae-glowing-speed-lines`, `ae-black-sphere-effect`, `ae-anime-op-light-rays` (+ `parameter-sheet.md`), `ae-anime-text-motion`, `ae-flower-sea-anim`, `ae-cartoon-tears`, `ae-mc-cartoon-map`, `ae-abstract-growth-transition`, `ae-cartoon-lines`
+- **Element 3D & E3D × Particular Hybrid (9)**: `ae-card-dealing-anim`, `ae-text-space`, `ae-stylized-scene-v1`, `ae-stylized-scene-v2`, `ae-anime-mirror-character`, `ae-umbrella-page-flip` (+ `parameter-sheet.md`), `ae-glowing-light-lines` (+ `parameter-sheet.md`), `ae-anime-petal-rain`, `ae-e3d-particle-interaction`
+- **Superluminal Stardust (6)**: `ae-split-animation`, `ae-energy-flow`, `ae-flying-film-strip`, `ae-sword-stream-converge`, `ae-watery-anime-eyes`, `ae-fingerprint-transition` (+ `parameter-sheet.md`)
+- **Specialty Plugins & Scripts (4)**: `ae-particle-flow` (`Fluxion v1.1`), `ae-line-maze` (`BAO Boa`), `ae-maze-growth-anim` (`mazeFX` + `AutoFill v1.1.5`), `ae-lyric-morph-motion` (`TextExploder` + `Super Morphings 1.0.2`)
+
+### Changed
+- Standardized explicit plugin requirement badges (`[需插件: ...]` / `[纯 AE 原生]` / `[核心纯 AE 原生]` / `[需脚本: ...]`) across all **51** Skills, with inline per-step tags on new complex tutorials.
+- Normalized **vendor-neutral AE MCP** automation guidance across all **51** Skills (removed hardcoded tool names and internal-only skill references).
+- Updated bilingual `README.md`, `README.en.md`, and `CONTRIBUTING.md`.
+
 ## [v0.1.0] - 2026-12-24
 
 Initial release with **7** pixel-verified Adobe After Effects tutorial Skills distilled from Bilibili creator **AE胡老师** (`mid: 360442264`).

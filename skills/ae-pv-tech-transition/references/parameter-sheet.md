@@ -232,4 +232,4 @@
 | Trapcode Particular | Particular | `tc Particular` |
 | Deep Glow | Deep Glow | `PE Deep Glow`（以当前 AE 实例 `app.effects` 实查为准！） |
 
-> 提醒：任何自动化脚本操作 AE 前，遵循 `ae-flow` 与 `ae-effect-scout` 约定先读全 `app.effects` 核对当前机器真实 `matchName` 和属性名，再分批写入可编辑关键帧；不要硬编码第三方插件私有参数索引。
+> 提醒：任何自动化脚本操作 AE 前，遵循 曲线编辑器 与 只读枚举 `app.effects` 约定先读全 `app.effects` 核对当前机器真实 `matchName` 和属性名，再分批写入可编辑关键帧；不要硬编码第三方插件私有参数索引。
