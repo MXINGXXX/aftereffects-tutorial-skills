@@ -7,20 +7,21 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-71%20(Growing)-success.svg)](#included-skills)
-[![Reference Images](https://img.shields.io/badge/Annotated%20Images-501-orange.svg)](#included-skills)
+[![Skills Count](https://img.shields.io/badge/Skills-111%20(Growing)-success.svg)](#included-skills)
+[![Reference Images](https://img.shields.io/badge/Annotated%20Images-782-orange.svg)](#included-skills)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
 </div>
 
 **AE九转还魂丹skills** distills high-signal Adobe After Effects tutorials from **老胡** ([AE胡老师 on Bilibili](https://space.bilibili.com/360442264), with more creators to be added) into AI-ready Skills — so once installed, AI agents know how to properly operate AE plugins and build visual effects.
 
-> **Actively growing**: Now includes **71 pixel-verified Skills (501 annotated images + 5 extended `parameter-sheet.md` files)** covering pure AE native setups, Red Giant Trapcode suite, Element 3D, Superluminal Stardust, PhysicDesk/Physic3D, Newton 4, Transformer CEP, Plexus, Fluxion, BAO Boa, AutoFill, MazeFX, and script workflows.
+> **Actively growing**: Now includes **111 pixel-verified Skills (782 annotated images + 5 extended `parameter-sheet.md` files)** covering pure AE native setups, Red Giant Trapcode suite, Element 3D, RealFlow, Superluminal Stardust, PhysicDesk/Physic3D, Newton 4, BR Projection, Cut By Mask, Transformer CEP, Plexus, Fluxion, BAO Boa, AutoFill, MazeFX, and script workflows.
 
 ---
 
 ## Highlights
 
+- **v0.4.0 (2026-12-24)**: Added **40** advanced E3D / RealFlow fluid / physics / particle / native Skills (281 annotated images, all with exact Bilibili BV links), covering `RealFlow 10`, `BR Projection`, `Cut By Mask`, and stylized Honkai / Arknights / Minecraft VFX pipelines. Total: **111 Skills / 782 images**.
 - **v0.3.0 (2026-12-24)**: Added **20** new Skills (137 annotated images, all with exact Bilibili BV links) focused on core native, stylized, 2D motion, and physics/CEP extension workflows (`PhysicDesk`, `Physic3D`, `Newton 4`, `Transformer`). Total: **71 Skills / 501 images**.
 - **v0.2.0 (2026-12-24)**: Added **44** new Skills (316 annotated images + 4 parameter sheets); added explicit **`[需插件 / Plugin]` / `[纯 AE 原生 / Native]`** badges across all **51** Skills; normalized **vendor-neutral AE MCP guidance** (no hardcoded MCP tool names; `ok-use → computer use → template/manual` three-tier GUI fallback).
 - **v0.1.0 (2026-12-24)**: Initial release with **7** core VFX Skills (48 annotated images + 1 parameter sheet).
@@ -119,6 +120,51 @@
 | 69 | [`ae-cartoon-windmill-spin`](skills/ae-cartoon-windmill-spin/SKILL.md) | `E3D + Particular` | Bent 4-blade cartoon pinwheel array & blowing leaf particles | **Plugin** · Element 3D · Particular | [BV1x71QzQE7b](https://www.bilibili.com/video/BV1x71QzQE7b/) | `06:55` | 8 |
 | 70 | [`ae-cartoon-star-transition`](skills/ae-cartoon-star-transition/SKILL.md) | `Particular` | 4-point cartoon star sprite gradient transition with white outline | **Plugin** · Trapcode Particular + AE Native | [BV1Voy6zaEwg](https://www.bilibili.com/video/BV1Voy6zaEwg/) | `04:15` | 7 |
 | 71 | [`ae-watercolor-line-bg`](skills/ae-watercolor-line-bg/SKILL.md) | `Native / BG` | 7-step pure native stretched-fractal watercolor stripe background | **Native** · AE Native | [BV18GyozqEAs](https://www.bilibili.com/video/BV18GyozqEAs/) | `03:35` | 6 |
+
+### Batch 4 · v0.4.0 (40 Advanced E3D / Fluid / Physics / Particle & Native Skills)
+
+| # | Skill | Category | Summary | Plugins Required | Source | Length | Images |
+| :-: | :--- | :-: | :--- | :--- | :-: | :-: | :-: |
+| 72 | [`ae-magic-card-effect`](skills/ae-magic-card-effect/SKILL.md) | `E3D + Trapcode` | 3D flipping magic card with glowing orbital stroke | **Plugin** · E3D · Trapcode 3D Stroke | [BV1DnStzKEGn](https://www.bilibili.com/video/BV1DnStzKEGn/) | `14:22` | 7 |
+| 73 | [`ae-weapon-particle-glow`](skills/ae-weapon-particle-glow/SKILL.md) | `Particular` | Weapon silhouette particle glow & trail | **Plugin** · Trapcode Particular | [BV1aXUQzBE7U](https://www.bilibili.com/video/BV1aXUQzBE7U/) | `09:37` | 7 |
+| 74 | [`ae-particle-driven-audio`](skills/ae-particle-driven-audio/SKILL.md) | `Form / Audio` | Audio-driven 3D particle array waveform | **Plugin** · Trapcode Form · Sound Keys (opt) | [BV1VhUXzkEjV](https://www.bilibili.com/video/BV1VhUXzkEjV/) | `10:33` | 7 |
+| 75 | [`ae-palm-city-effect`](skills/ae-palm-city-effect/SKILL.md) | `Element 3D` | Floating miniature 3D city held in palm | **Plugin** · Element 3D v2 | [BV1sCUDzdE74](https://www.bilibili.com/video/BV1sCUDzdE74/) | `10:31` | 8 |
+| 76 | [`ae-book-open-effect`](skills/ae-book-open-effect/SKILL.md) | `Native / 3D` | Pure native 3D book opening animation | **Native** · AE Native (zero plugins) | [BV1fQUUzrEpN](https://www.bilibili.com/video/BV1fQUUzrEpN/) | `14:08` | 7 |
+| 77 | [`ae-desk-xmas-tree-converge`](skills/ae-desk-xmas-tree-converge/SKILL.md) | `E3D + Form` | Desk Christmas tree particle convergence | **Plugin** · E3D (2.2.3) · Form · Starglow | [BV15PU6zkELE](https://www.bilibili.com/video/BV15PU6zkELE/) | `08:24` | 8 |
+| 78 | [`ae-rhythm-cube-spiral`](skills/ae-rhythm-cube-spiral/SKILL.md) | `Element 3D` | Rhythm-game 3D cube spiral space tunnel | **Plugin** · Element 3D | [BV16QSFz3EM2](https://www.bilibili.com/video/BV16QSFz3EM2/) | `06:01` | 7 |
+| 79 | [`ae-mc-igloo-growth`](skills/ae-mc-igloo-growth/SKILL.md) | `Element 3D` | Minecraft igloo block-by-block growth animation | **Plugin** · Element 3D (2.2.3) | [BV1KfSczxEyk](https://www.bilibili.com/video/BV1KfSczxEyk/) | `04:50` | 6 |
+| 80 | [`ae-desktop-pc-perspective`](skills/ae-desktop-pc-perspective/SKILL.md) | `Element 3D` | Desktop monitor 3D perspective pop-out effect | **Plugin** · Element 3D | [BV1wNSFzCEgb](https://www.bilibili.com/video/BV1wNSFzCEgb/) | `05:47` | 7 |
+| 81 | [`ae-gold-burst-effect`](skills/ae-gold-burst-effect/SKILL.md) | `E3D + Physics` | Gold burst scatter animation (E3D + Physic3D) | **Plugin+Ext** · E3D (2.2.3) · Physic3D | [BV1R7UxziEvh](https://www.bilibili.com/video/BV1R7UxziEvh/) | `09:53` | 7 |
+| 82 | [`ae-armor-assemble-anim`](skills/ae-armor-assemble-anim/SKILL.md) | `Element 3D` | Multi-part 3D armor assembly animation | **Plugin** · Element 3D (2.2.3) | [BV1bTUszsE8g](https://www.bilibili.com/video/BV1bTUszsE8g/) | `06:31` | 7 |
+| 83 | [`ae-liquid-orbit-effect`](skills/ae-liquid-orbit-effect/SKILL.md) | `RealFlow + E3D` | Arknights-style orbiting liquid simulation | **Plugin** · RealFlow · Element 3D | [BV1SJUHzUE6i](https://www.bilibili.com/video/BV1SJUHzUE6i/) | `04:51` | 6 |
+| 84 | [`ae-mc-castle-growth`](skills/ae-mc-castle-growth/SKILL.md) | `Element 3D` | Minecraft castle block growth animation | **Plugin** · Element 3D (2.2.3) | [BV1oPUHzfE2e](https://www.bilibili.com/video/BV1oPUHzfE2e/) | `03:15` | 6 |
+| 85 | [`ae-ark-p3-classroom`](skills/ae-ark-p3-classroom/SKILL.md) | `E3D + Particular` | Arknights P3 stylized 3D classroom scene | **Plugin** · E3D · Deep Glow 2 · Particular | [BV1tKUpz7EKM](https://www.bilibili.com/video/BV1tKUpz7EKM/) | `07:17` | 7 |
+| 86 | [`ae-glowing-xmas-tree-particles`](skills/ae-glowing-xmas-tree-particles/SKILL.md) | `Particular` | Glowing spiral Christmas tree particles & flares | **Plugin** · Particular · Optical Flares | [BV17fUjzmEuG](https://www.bilibili.com/video/BV17fUjzmEuG/) | `08:56` | 7 |
+| 87 | [`ae-film-strip-orbit`](skills/ae-film-strip-orbit/SKILL.md) | `Native / 3D` | Pure native 3D orbiting film strip ring | **Native** · AE Native | [BV1JeU7z9Efz](https://www.bilibili.com/video/BV1JeU7z9Efz/) | `02:47` | 7 |
+| 88 | [`ae-particle-xmas-tree`](skills/ae-particle-xmas-tree/SKILL.md) | `Particular` | Spiral path-emitted particle Christmas tree | **Plugin** · Trapcode Particular | [BV1HsUizkEu7](https://www.bilibili.com/video/BV1HsUizkEu7/) | `08:54` | 7 |
+| 89 | [`ae-wine-pour-effect`](skills/ae-wine-pour-effect/SKILL.md) | `Native / Stylized` | Stylized wine pouring animation (zero plugins) | **Native** · AE Native (zero plugins) | [BV1iKmfzFEhf](https://www.bilibili.com/video/BV1iKmfzFEhf/) | `03:20` | 6 |
+| 90 | [`ae-tracked-armor-comp`](skills/ae-tracked-armor-comp/SKILL.md) | `E3D / Tracking` | Camera-tracked 3D armor live-action composite | **Plugin** · Element 3D (2.2.3) | [BV1rXmdzcEzS](https://www.bilibili.com/video/BV1rXmdzcEzS/) | `06:17` | 7 |
+| 91 | [`ae-wine-glass-splash`](skills/ae-wine-glass-splash/SKILL.md) | `RealFlow + E3D` | Wine glass liquid splash simulation | **Plugin** · RealFlow 10 · Element 3D | [BV1qom9zSECu](https://www.bilibili.com/video/BV1qom9zSECu/) | `05:46` | 7 |
+| 92 | [`ae-soul-gem-effect`](skills/ae-soul-gem-effect/SKILL.md) | `Element 3D` | Magical girl faceted soul gem shader & glow | **Plugin** · E3D · Pro Shaders 2 · Deep Glow 2 | [BV17vmRz9Edb](https://www.bilibili.com/video/BV17vmRz9Edb/) | `04:18` | 7 |
+| 93 | [`ae-pingpong-effect`](skills/ae-pingpong-effect/SKILL.md) | `Particular + OF` | Ping-pong high-speed glow trail & impact sparks | **Plugin** · Optical Flares · Particular | [BV1HvmmzrE9g](https://www.bilibili.com/video/BV1HvmmzrE9g/) | `02:17` | 7 |
+| 94 | [`ae-spiral-water-flow`](skills/ae-spiral-water-flow/SKILL.md) | `RealFlow + E3D` | Spiral water flow simulation & E3D shading | **Plugin** · RealFlow 10 · E3D (2.2.3) | [BV1zEm2zYEg4](https://www.bilibili.com/video/BV1zEm2zYEg4/) | `04:02` | 7 |
+| 95 | [`ae-staircase-growth-anim`](skills/ae-staircase-growth-anim/SKILL.md) | `Element 3D` | Honor of Kings-style 3D staircase growth | **Plugin** · Element 3D (2.2.3) | [BV1JYUKzREH3](https://www.bilibili.com/video/BV1JYUKzREH3/) | `07:16` | 7 |
+| 96 | [`ae-flying-tickets-anim`](skills/ae-flying-tickets-anim/SKILL.md) | `Particular` | 3D flying & tumbling ticket sprite particles | **Plugin** · Trapcode Particular | [BV1mZUKzqEHg](https://www.bilibili.com/video/BV1mZUKzqEHg/) | `05:43` | 7 |
+| 97 | [`ae-chromatic-heart-effect`](skills/ae-chromatic-heart-effect/SKILL.md) | `Element 3D` | Honkai-style holographic chromatic 3D heart | **Plugin** · E3D (2.2.3) · Holographic Foil | [BV1YXCRzqEzK](https://www.bilibili.com/video/BV1YXCRzqEzK/) | `05:57` | 8 |
+| 98 | [`ae-time-tunnel-effect`](skills/ae-time-tunnel-effect/SKILL.md) | `Element 3D` | Honkai-style 3D geometric time tunnel | **Plugin** · Element 3D (2.2.3) | [BV1yHCDzGECY](https://www.bilibili.com/video/BV1yHCDzGECY/) | `06:37` | 8 |
+| 99 | [`ae-crystal-apple-effect`](skills/ae-crystal-apple-effect/SKILL.md) | `Element 3D` | Honkai-style refractive 3D crystal apple | **Plugin** · Element 3D (2.2.3) | [BV17ECQzPEsx](https://www.bilibili.com/video/BV17ECQzPEsx/) | `06:40` | 7 |
+| 100 | [`ae-mc-shatter-effect`](skills/ae-mc-shatter-effect/SKILL.md) | `Physics / 3D` | Minecraft-style 3D rigid-body block shatter | **Extension** · Physic3D | [BV1JsC2zRETx](https://www.bilibili.com/video/BV1JsC2zRETx/) | `06:19` | 7 |
+| 101 | [`ae-compass-underwater-bubbles`](skills/ae-compass-underwater-bubbles/SKILL.md) | `E3D + Particular` | Honkai-style 3D compass & underwater bubbles | **Plugin** · Element 3D · Particular | [BV1icyPzPEXy](https://www.bilibili.com/video/BV1icyPzPEXy/) | `07:30` | 7 |
+| 102 | [`ae-hanging-film-effect`](skills/ae-hanging-film-effect/SKILL.md) | `Element 3D` | Honkai-style hanging 3D film strip array | **Plugin** · Element 3D | [BV1KByczGEEA](https://www.bilibili.com/video/BV1KByczGEEA/) | `08:52` | 7 |
+| 103 | [`ae-film-negative-motion`](skills/ae-film-negative-motion/SKILL.md) | `Stardust` | Honkai-style Stardust film negative motion | **Plugin** · Superluminal Stardust | [BV1ZRycz8Exh](https://www.bilibili.com/video/BV1ZRycz8Exh/) | `09:15` | 7 |
+| 104 | [`ae-oneclick-film-space`](skills/ae-oneclick-film-space/SKILL.md) | `Element 3D` | One-click 3D film strip space setup | **Plugin** · Element 3D (2.2.3) | [BV1zbCxzhEjD](https://www.bilibili.com/video/BV1zbCxzhEjD/) | `06:26` | 7 |
+| 105 | [`ae-flip-title-v3`](skills/ae-flip-title-v3/SKILL.md) | `Extension / Text` | Wandering Earth 3-style flip title v3 | **Extension** · Cut By Mask | [BV1PcC4zzEwF](https://www.bilibili.com/video/BV1PcC4zzEwF/) | `04:03` | 7 |
+| 106 | [`ae-face-morph-effect`](skills/ae-face-morph-effect/SKILL.md) | `Element 3D` | Naruto-style 3D face morph transition | **Plugin** · Element 3D | [BV1A1C7zmEgg](https://www.bilibili.com/video/BV1A1C7zmEgg/) | `05:21` | 8 |
+| 107 | [`ae-stylized-cup-op`](skills/ae-stylized-cup-op/SKILL.md) | `Element 3D` | Stylized 3D cup OP motion graphic | **Plugin** · Element 3D (2.2.3) | [BV1eZCizHEW1](https://www.bilibili.com/video/BV1eZCizHEW1/) | `04:50` | 7 |
+| 108 | [`ae-coin-drop-op`](skills/ae-coin-drop-op/SKILL.md) | `Physics / 3D` | 3D coin drop rigid-body simulation | **Extension** · Physic3D | [BV1PeCezcEdD](https://www.bilibili.com/video/BV1PeCezcEdD/) | `10:35` | 7 |
+| 109 | [`ae-ground-illusion-spiral`](skills/ae-ground-illusion-spiral/SKILL.md) | `Projection / E3D` | Ground illusion spiral projection (BR Projection) | **Plugin** · BR Projection 1.01 · E3D (2.2.2) | [BV1vuCFzEEn5](https://www.bilibili.com/video/BV1vuCFzEEn5/) | `03:56` | 7 |
+| 110 | [`ae-ground-growth-anim`](skills/ae-ground-growth-anim/SKILL.md) | `Element 3D` | 3D ground geometry growth & glow animation | **Plugin** · Element 3D · Deep Glow 2 | [BV1FHCczFEuS](https://www.bilibili.com/video/BV1FHCczFEuS/) | `04:56` | 7 |
+| 111 | [`ae-magic-sword-circle`](skills/ae-magic-sword-circle/SKILL.md) | `Element 3D` | 3D orbiting magic sword circle array | **Plugin** · Element 3D v2.2+ | [BV12mkSz6Eky](https://www.bilibili.com/video/BV12mkSz6Eky/) | `04:35` | 7 |
 
 ---
 

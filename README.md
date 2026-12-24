@@ -7,8 +7,8 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-71%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
-[![Reference Images](https://img.shields.io/badge/Annotated%20Images-501-orange.svg)](#已收录-skills-总览)
+[![Skills Count](https://img.shields.io/badge/Skills-111%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
+[![Reference Images](https://img.shields.io/badge/Annotated%20Images-782-orange.svg)](#已收录-skills-总览)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
 </div>
@@ -17,12 +17,13 @@
 
 每份 Skill 都经逐帧拆解与原分辨率截帧像素级核对真实 UI 参数，整理成结构化的 **`SKILL.md` + 高清标注参考图**。无论你是人类学习者还是 AI Agent（Claude Code / Codex / ADE / Gemini / Cursor 等），读取任意一份 Skill 即可掌握**效果原理、精确参数、插件依赖标注、无插件替代方案、图层/节点拓扑、易错纠偏与供应商中立的自动化边界**。
 
-> **持续更新中**：现已收录 **71 份逐帧核验实战 Skill（共 501 张高清标注图，5 份附全量 `parameter-sheet.md` 参数表）**，覆盖纯 AE 原生、Red Giant Trapcode 全家桶、Element 3D、Superluminal Stardust 节点粒子、PhysicDesk/Physic3D、Newton 4、Transformer 扩展、Plexus、Fluxion、BAO Boa、AutoFill、MazeFX 与热门脚本工作流。后续仍会持续补充新视频。
+> **持续更新中**：现已收录 **111 份逐帧核验实战 Skill（共 782 张高清标注图，5 份附全量 `parameter-sheet.md` 参数表）**，覆盖纯 AE 原生、Red Giant Trapcode 全家桶、Element 3D、RealFlow 流体、Superluminal Stardust 节点粒子、PhysicDesk/Physic3D、Newton 4、BR Projection、Cut By Mask、Transformer 扩展、Plexus、Fluxion、BAO Boa、AutoFill、MazeFX 与热门脚本工作流。后续仍会持续补充新视频。
 
 ---
 
 ## 更新摘要
 
+- **v0.4.0（2026-12-24）**：新增第四批 **40 份** 进阶 E3D / 流体 / 物理 / 粒子与原生实战 Skills（281 张高清标注图，全部附精确 B 站 BV 链接），总计达 **111 份 Skills / 782 张标注图**；新增 `RealFlow 10` 流体、`BR Projection` 地面投影、`Cut By Mask` 翻转标题及大量《崩坏》/《明日方舟》/《酒鬼女神》/MC 方块风实战管线。
 - **v0.3.0（2026-12-24）**：新增第三批 **20 份** 基础/风格化/2D/动效与物理扩展 Skills（137 张高清标注图，全部附精确 B 站 BV 链接），总计达 **71 份 Skills / 501 张标注图**；覆盖纯原生燃烧转场、文字翻转、水彩线条背景、电波扩散，以及 `PhysicDesk`、`Physic3D`、`Newton 4`、`Transformer` 扩展等新管线。
 - **v0.2.0（2026-12-24）**：新增第二批 **44 份** After Effects 实战 Skills（316 张高清标注图 + 4 份长教程全量参数表）；全部 **51 份** Skills 统一补充顶部与步骤级 **`[需插件: ...]` / `[纯 AE 原生]`** 清晰标注；统一升级为**供应商中立 AE MCP 规范**（不写死特定 MCP 工具名，按通用桥接能力与 `ok-use → computer use → 模板/人工` 三级链描述）。
 - **v0.1.0（2026-12-24）**：首发 **7 份** 核心特效 Skills（48 张高清标注图 + 1 份参数表）。
@@ -32,7 +33,7 @@
 ## 目录
 
 - [涵盖领域与插件分类统计](#涵盖领域与插件分类统计)
-- [已收录 Skills 总览（71 份）](#已收录-skills-总览)
+- [已收录 Skills 总览（111 份）](#已收录-skills-总览)
 - [使用方式](#使用方式)
 - [来源致谢与提炼模型说明](#来源致谢与提炼模型说明)
 - [AE MCP 兼容性、插件标注与常见问题](#ae-mcp-兼容性插件标注与常见问题)
@@ -45,11 +46,11 @@
 
 | 领域 / 管线 | 数量 | 代表技能 | 插件要求 |
 | :--- | :-: | :--- | :--- |
-| **纯 AE 原生（零第三方插件 / 可选扩展）** | 14 | `ae-anime-fire` · `ae-cartoon-transition` · `ae-glass-slice-effect` · `ae-bw-impact-flash` · `ae-spiral-film-shatter` 等 | 零第三方插件（或仅可选项） |
-| **Red Giant Trapcode 系列**（Particular / Form / Mir / 3D Stroke / Starglow / EchoSpace / Shine） | 22 | `ae-infinite-fireworks` · `ae-pv-tech-transition` · `ae-mc-text-converge` · `ae-anime-op-light-rays` · `ae-mc-cartoon-map` 等 | 需对应 Trapcode 插件 |
-| **Element 3D 与 E3D × 粒子混合** | 18 | `ae-glass-crack-glow` · `ae-concept-line-motion` · `ae-card-dealing-anim` · `ae-umbrella-page-flip` · `ae-e3d-particle-interaction` 等 | 需 Element 3D（部分叠加 Particular / Deep Glow） |
-| **Superluminal Stardust 节点粒子** | 7 | `ae-split-animation` · `ae-energy-flow` · `ae-flying-film-strip` · `ae-sword-stream-converge` · `ae-fingerprint-transition` 等 | 需 Stardust（节点画布为私有 UI） |
-| **专精插件 / 物理与 CEP 扩展 / 脚本** | 11 | `ae-text-string-connect`（Plexus） · `ae-particle-flow`（Fluxion v1.1） · `ae-line-maze`（BAO Boa） · `ae-maze-growth-anim`（MazeFX + AutoFill） · `ae-lyric-morph-motion` | 需对应插件/脚本（多附原生替代） |
+| **纯 AE 原生（零第三方插件 / 可选扩展）** | 17 | `ae-anime-fire` · `ae-cartoon-transition` · `ae-glass-slice-effect` · `ae-bw-impact-flash` · `ae-spiral-film-shatter` 等 | 零第三方插件（或仅可选项） |
+| **Red Giant Trapcode 系列**（Particular / Form / Mir / 3D Stroke / Starglow / EchoSpace / Shine） | 28 | `ae-infinite-fireworks` · `ae-pv-tech-transition` · `ae-mc-text-converge` · `ae-anime-op-light-rays` · `ae-mc-cartoon-map` 等 | 需对应 Trapcode 插件 |
+| **Element 3D 与 E3D × 粒子混合** | 41 | `ae-glass-crack-glow` · `ae-concept-line-motion` · `ae-card-dealing-anim` · `ae-umbrella-page-flip` · `ae-e3d-particle-interaction` 等 | 需 Element 3D（部分叠加 Particular / Deep Glow） |
+| **Superluminal Stardust 节点粒子** | 8 | `ae-split-animation` · `ae-energy-flow` · `ae-flying-film-strip` · `ae-sword-stream-converge` · `ae-fingerprint-transition` 等 | 需 Stardust（节点画布为私有 UI） |
+| **专精插件 / 流体 / 物理与 CEP 扩展 / 脚本** | 18 | `ae-text-string-connect`（Plexus） · `ae-particle-flow`（Fluxion v1.1） · `ae-line-maze`（BAO Boa） · `ae-maze-growth-anim`（MazeFX + AutoFill） · `ae-lyric-morph-motion` | 需对应插件/脚本（多附原生替代） |
 
 *(注：部分技能同时涉及 E3D + Particular 或原生 + 可选插件，以上按主要管线归类。每份 `SKILL.md` 顶部均已用醒目标签注明是否依赖第三方插件。)*
 
@@ -146,6 +147,51 @@
 | 70 | [`ae-cartoon-star-transition`](skills/ae-cartoon-star-transition/SKILL.md) | `粒子 / Particular` | 卡通四芒星精灵渐变上色与白描边转场 | **插件** · Trapcode Particular + AE 原生 | [BV1Voy6zaEwg](https://www.bilibili.com/video/BV1Voy6zaEwg/) | `04:15` | 7 张 |
 | 71 | [`ae-watercolor-line-bg`](skills/ae-watercolor-line-bg/SKILL.md) | `纯原生 / 背景` | 7 步纯原生分形拉丝水彩流动条纹背景 | **原生** · AE 原生 | [BV18GyozqEAs](https://www.bilibili.com/video/BV18GyozqEAs/) | `03:35` | 6 张 |
 
+### 第四批 · v0.4.0（40 份进阶 E3D / 流体 / 物理 / 粒子与原生实战）
+
+| # | Skill（点击阅读） | 分类 | 效果简介 | 插件标注 | B站原视频 | 时长 | 配图 |
+| :-: | :--- | :-: | :--- | :--- | :-: | :-: | :-: |
+| 72 | [`ae-magic-card-effect`](skills/ae-magic-card-effect/SKILL.md) | `3D混合 / E3D+粒子` | 3D 翻转魔法卡牌与环形流光描边 | **插件** · E3D · Trapcode 3D Stroke | [BV1DnStzKEGn](https://www.bilibili.com/video/BV1DnStzKEGn/) | `14:22` | 7 张 |
+| 73 | [`ae-weapon-particle-glow`](skills/ae-weapon-particle-glow/SKILL.md) | `粒子 / Particular` | 武器轮廓粒子流光与拖尾辉光 | **插件** · Trapcode Particular | [BV1aXUQzBE7U](https://www.bilibili.com/video/BV1aXUQzBE7U/) | `09:37` | 7 张 |
+| 74 | [`ae-particle-driven-audio`](skills/ae-particle-driven-audio/SKILL.md) | `粒子 / Form` | 音频振幅驱动 3D 粒子阵列波形 | **插件** · Trapcode Form · Sound Keys (可选) | [BV1VhUXzkEjV](https://www.bilibili.com/video/BV1VhUXzkEjV/) | `10:33` | 7 张 |
+| 75 | [`ae-palm-city-effect`](skills/ae-palm-city-effect/SKILL.md) | `3D / Element 3D` | 掌中悬浮 3D 微缩城市立体合成 | **插件** · Element 3D v2 | [BV1sCUDzdE74](https://www.bilibili.com/video/BV1sCUDzdE74/) | `10:31` | 8 张 |
+| 76 | [`ae-book-open-effect`](skills/ae-book-open-effect/SKILL.md) | `纯原生 / 3D合成` | 纯原生 3D 图层翻转打开图书动画 | **原生** · AE 原生（零第三方插件） | [BV1fQUUzrEpN](https://www.bilibili.com/video/BV1fQUUzrEpN/) | `14:08` | 7 张 |
+| 77 | [`ae-desk-xmas-tree-converge`](skills/ae-desk-xmas-tree-converge/SKILL.md) | `3D混合 / E3D+粒子` | 桌面圣诞树星光粒子汇聚成树 | **插件** · E3D (2.2.3) · Form · Starglow | [BV15PU6zkELE](https://www.bilibili.com/video/BV15PU6zkELE/) | `08:24` | 8 张 |
+| 78 | [`ae-rhythm-cube-spiral`](skills/ae-rhythm-cube-spiral/SKILL.md) | `3D / Element 3D` | 音游风 3D 方块螺旋空间推进阵列 | **插件** · Element 3D | [BV16QSFz3EM2](https://www.bilibili.com/video/BV16QSFz3EM2/) | `06:01` | 7 张 |
+| 79 | [`ae-mc-igloo-growth`](skills/ae-mc-igloo-growth/SKILL.md) | `3D / Element 3D` | MC 冰屋像素方块逐层生长动画 | **插件** · Element 3D (2.2.3) | [BV1KfSczxEyk](https://www.bilibili.com/video/BV1KfSczxEyk/) | `04:50` | 6 张 |
+| 80 | [`ae-desktop-pc-perspective`](skills/ae-desktop-pc-perspective/SKILL.md) | `3D / Element 3D` | 桌面电脑屏幕 3D 空间透视穿出 | **插件** · Element 3D | [BV1wNSFzCEgb](https://www.bilibili.com/video/BV1wNSFzCEgb/) | `05:47` | 7 张 |
+| 81 | [`ae-gold-burst-effect`](skills/ae-gold-burst-effect/SKILL.md) | `3D / 物理混合` | 金币/金属方块爆裂飞散（E3D + 物理） | **插件+扩展** · E3D (2.2.3) · Physic3D | [BV1R7UxziEvh](https://www.bilibili.com/video/BV1R7UxziEvh/) | `09:53` | 7 张 |
+| 82 | [`ae-armor-assemble-anim`](skills/ae-armor-assemble-anim/SKILL.md) | `3D / Element 3D` | 分件铠甲 3D 空间飞入组合动画 | **插件** · Element 3D (2.2.3) | [BV1bTUszsE8g](https://www.bilibili.com/video/BV1bTUszsE8g/) | `06:31` | 7 张 |
+| 83 | [`ae-liquid-orbit-effect`](skills/ae-liquid-orbit-effect/SKILL.md) | `流体 / RealFlow+E3D` | 《明日方舟》风液体环绕流体模拟 | **插件** · RealFlow · Element 3D | [BV1SJUHzUE6i](https://www.bilibili.com/video/BV1SJUHzUE6i/) | `04:51` | 6 张 |
+| 84 | [`ae-mc-castle-growth`](skills/ae-mc-castle-growth/SKILL.md) | `3D / Element 3D` | MC 城堡大型方块结构生长动画 | **插件** · Element 3D (2.2.3) | [BV1oPUHzfE2e](https://www.bilibili.com/video/BV1oPUHzfE2e/) | `03:15` | 6 张 |
+| 85 | [`ae-ark-p3-classroom`](skills/ae-ark-p3-classroom/SKILL.md) | `3D混合 / E3D+粒子` | 《明日方舟》P3 风格化 3D 教室氛围 | **插件** · E3D · Deep Glow 2 · Particular | [BV1tKUpz7EKM](https://www.bilibili.com/video/BV1tKUpz7EKM/) | `07:17` | 7 张 |
+| 86 | [`ae-glowing-xmas-tree-particles`](skills/ae-glowing-xmas-tree-particles/SKILL.md) | `粒子 / Particular` | 绚丽发光圣诞树螺旋粒子与光学耀斑 | **插件** · Particular · Optical Flares | [BV17fUjzmEuG](https://www.bilibili.com/video/BV17fUjzmEuG/) | `08:56` | 7 张 |
+| 87 | [`ae-film-strip-orbit`](skills/ae-film-strip-orbit/SKILL.md) | `纯原生 / 3D合成` | 纯原生 3D 胶卷圆环环绕旋转展示 | **原生** · AE 原生 | [BV1JeU7z9Efz](https://www.bilibili.com/video/BV1JeU7z9Efz/) | `02:47` | 7 张 |
+| 88 | [`ae-particle-xmas-tree`](skills/ae-particle-xmas-tree/SKILL.md) | `粒子 / Particular` | 3D 螺旋路径发射粒子圣诞树 | **插件** · Trapcode Particular | [BV1HsUizkEu7](https://www.bilibili.com/video/BV1HsUizkEu7/) | `08:54` | 7 张 |
+| 89 | [`ae-wine-pour-effect`](skills/ae-wine-pour-effect/SKILL.md) | `纯原生 / 风格化` | 风格化《酒鬼女神》倒酒液体动效 | **原生** · AE 原生（零第三方插件） | [BV1iKmfzFEhf](https://www.bilibili.com/video/BV1iKmfzFEhf/) | `03:20` | 6 张 |
+| 90 | [`ae-tracked-armor-comp`](skills/ae-tracked-armor-comp/SKILL.md) | `3D / 追踪合成` | 镜头运动跟踪中的 3D 铠甲实景合成 | **插件** · Element 3D (2.2.3) | [BV1rXmdzcEzS](https://www.bilibili.com/video/BV1rXmdzcEzS/) | `06:17` | 7 张 |
+| 91 | [`ae-wine-glass-splash`](skills/ae-wine-glass-splash/SKILL.md) | `流体 / RealFlow+E3D` | 酒杯液体倾泻洒水流体与玻璃材质 | **插件** · RealFlow 10 · Element 3D | [BV1qom9zSECu](https://www.bilibili.com/video/BV1qom9zSECu/) | `05:46` | 7 张 |
+| 92 | [`ae-soul-gem-effect`](skills/ae-soul-gem-effect/SKILL.md) | `3D / Element 3D` | 魔法少女多面体灵魂宝石折射发光 | **插件** · E3D · Pro Shaders 2 · Deep Glow 2 | [BV17vmRz9Edb](https://www.bilibili.com/video/BV17vmRz9Edb/) | `04:18` | 7 张 |
+| 93 | [`ae-pingpong-effect`](skills/ae-pingpong-effect/SKILL.md) | `粒子 / 光学耀斑` | 乒乓球高速拖尾光斑与击球迸发粒子 | **插件** · Optical Flares · Particular | [BV1HvmmzrE9g](https://www.bilibili.com/video/BV1HvmmzrE9g/) | `02:17` | 7 张 |
+| 94 | [`ae-spiral-water-flow`](skills/ae-spiral-water-flow/SKILL.md) | `流体 / RealFlow+E3D` | 螺旋上升水流模拟与 E3D 折射渲染 | **插件** · RealFlow 10 · E3D (2.2.3) | [BV1zEm2zYEg4](https://www.bilibili.com/video/BV1zEm2zYEg4/) | `04:02` | 7 张 |
+| 95 | [`ae-staircase-growth-anim`](skills/ae-staircase-growth-anim/SKILL.md) | `3D / Element 3D` | 《王者荣耀》风 3D 阶梯逐级生长 | **插件** · Element 3D (2.2.3) | [BV1JYUKzREH3](https://www.bilibili.com/video/BV1JYUKzREH3/) | `07:16` | 7 张 |
+| 96 | [`ae-flying-tickets-anim`](skills/ae-flying-tickets-anim/SKILL.md) | `粒子 / Particular` | 3D 空间飞舞旋转门票精灵粒子群 | **插件** · Trapcode Particular | [BV1mZUKzqEHg](https://www.bilibili.com/video/BV1mZUKzqEHg/) | `05:43` | 7 张 |
+| 97 | [`ae-chromatic-heart-effect`](skills/ae-chromatic-heart-effect/SKILL.md) | `3D / Element 3D` | 《崩坏》风全息炫彩箔材质 3D 心脏 | **插件** · E3D (2.2.3) · Holographic Foil | [BV1YXCRzqEzK](https://www.bilibili.com/video/BV1YXCRzqEzK/) | `05:57` | 8 张 |
+| 98 | [`ae-time-tunnel-effect`](skills/ae-time-tunnel-effect/SKILL.md) | `3D / Element 3D` | 《崩坏》风 3D 几何时间隧道穿梭 | **插件** · Element 3D (2.2.3) | [BV1yHCDzGECY](https://www.bilibili.com/video/BV1yHCDzGECY/) | `06:37` | 8 张 |
+| 99 | [`ae-crystal-apple-effect`](skills/ae-crystal-apple-effect/SKILL.md) | `3D / Element 3D` | 《崩坏》风透明折射水晶苹果质感 | **插件** · Element 3D (2.2.3) | [BV17ECQzPEsx](https://www.bilibili.com/video/BV17ECQzPEsx/) | `06:40` | 7 张 |
+| 100 | [`ae-mc-shatter-effect`](skills/ae-mc-shatter-effect/SKILL.md) | `物理扩展 / 3D` | MC 像素方块 3D 刚体破碎坍塌 | **扩展** · Physic3D | [BV1JsC2zRETx](https://www.bilibili.com/video/BV1JsC2zRETx/) | `06:19` | 7 张 |
+| 101 | [`ae-compass-underwater-bubbles`](skills/ae-compass-underwater-bubbles/SKILL.md) | `3D混合 / E3D+粒子` | 《崩坏》风 3D 罗盘与水下上升气泡 | **插件** · Element 3D · Particular | [BV1icyPzPEXy](https://www.bilibili.com/video/BV1icyPzPEXy/) | `07:30` | 7 张 |
+| 102 | [`ae-hanging-film-effect`](skills/ae-hanging-film-effect/SKILL.md) | `3D / Element 3D` | 《崩坏》风 3D 悬挂飘动胶片阵列 | **插件** · Element 3D | [BV1KByczGEEA](https://www.bilibili.com/video/BV1KByczGEEA/) | `08:52` | 7 张 |
+| 103 | [`ae-film-negative-motion`](skills/ae-film-negative-motion/SKILL.md) | `节点粒子 / Stardust` | 《崩坏》风 Stardust 底片空间运动 | **插件** · Superluminal Stardust | [BV1ZRycz8Exh](https://www.bilibili.com/video/BV1ZRycz8Exh/) | `09:15` | 7 张 |
+| 104 | [`ae-oneclick-film-space`](skills/ae-oneclick-film-space/SKILL.md) | `3D / Element 3D` | 一键生成 3D 胶卷空间环绕展示 | **插件** · Element 3D (2.2.3) | [BV1zbCxzhEjD](https://www.bilibili.com/video/BV1zbCxzhEjD/) | `06:26` | 7 张 |
+| 105 | [`ae-flip-title-v3`](skills/ae-flip-title-v3/SKILL.md) | `CEP 扩展 / 文字` | 《流浪地球3》风遮罩翻转标题 3.0 | **扩展** · Cut By Mask | [BV1PcC4zzEwF](https://www.bilibili.com/video/BV1PcC4zzEwF/) | `04:03` | 7 张 |
+| 106 | [`ae-face-morph-effect`](skills/ae-face-morph-effect/SKILL.md) | `3D / Element 3D` | 《火影》风 3D 几何面具翻转切换变脸 | **插件** · Element 3D | [BV1A1C7zmEgg](https://www.bilibili.com/video/BV1A1C7zmEgg/) | `05:21` | 8 张 |
+| 107 | [`ae-stylized-cup-op`](skills/ae-stylized-cup-op/SKILL.md) | `3D / Element 3D` | 《酒鬼女神》OP 风格化 3D 杯子动效 | **插件** · Element 3D (2.2.3) | [BV1eZCizHEW1](https://www.bilibili.com/video/BV1eZCizHEW1/) | `04:50` | 7 张 |
+| 108 | [`ae-coin-drop-op`](skills/ae-coin-drop-op/SKILL.md) | `物理扩展 / 3D` | 《酒鬼女神》OP 硬币 3D 物理掉落堆积 | **扩展** · Physic3D | [BV1PeCezcEdD](https://www.bilibili.com/video/BV1PeCezcEdD/) | `10:35` | 7 张 |
+| 109 | [`ae-ground-illusion-spiral`](skills/ae-ground-illusion-spiral/SKILL.md) | `专精插件 / 投影` | 地面错觉螺旋透视投射（BR Projection） | **插件** · BR Projection 1.01 · E3D (2.2.2) | [BV1vuCFzEEn5](https://www.bilibili.com/video/BV1vuCFzEEn5/) | `03:56` | 7 张 |
+| 110 | [`ae-ground-growth-anim`](skills/ae-ground-growth-anim/SKILL.md) | `3D / Element 3D` | 3D 地面几何结构生长与辉光氛围 | **插件** · Element 3D · Deep Glow 2 | [BV1FHCczFEuS](https://www.bilibili.com/video/BV1FHCczFEuS/) | `04:56` | 7 张 |
+| 111 | [`ae-magic-sword-circle`](skills/ae-magic-sword-circle/SKILL.md) | `3D / Element 3D` | 3D 飞剑阵列环绕旋转剑阵特效 | **插件** · Element 3D v2.2+ | [BV12mkSz6Eky](https://www.bilibili.com/video/BV12mkSz6Eky/) | `04:35` | 7 张 |
+
 ---
 
 ## 使用方式
@@ -171,7 +217,7 @@ git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 
 ### 教程内容来源
 
-本仓库目前 **71 份 Skills** 全部提炼、核验自 B 站 UP 主 **[AE胡老师](https://space.bilibili.com/360442264)**（`https://space.bilibili.com/360442264`）公开发布的 After Effects 免费教学视频。  
+本仓库目前 **111 份 Skills** 全部提炼、核验自 B 站 UP 主 **[AE胡老师](https://space.bilibili.com/360442264)**（`https://space.bilibili.com/360442264`）公开发布的 After Effects 免费教学视频。  
 强烈推荐前往原视频一键三连支持原作者！本仓库仅整理结构化操作步骤、原理总结与教学标注截图，不包含原视频文件、商业插件安装包或付费素材。
 
 ### 提炼所用模型与核验流程
@@ -193,7 +239,7 @@ git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 ## AE MCP 兼容性、插件标注与常见问题
 
 1. **为什么不写死某一款 AE MCP 工具名？**  
-   不同用户的 Agent 接入 After Effects 的桥接实现各不相同（如各类开源 `ae-mcp`、ExtendScript socket/文件桥接、`AfterFX.exe -r` 命令行或无 MCP 纯人工）。本仓库全部 71 份 Skill 均采用**供应商中立的通用能力描述**：
+   不同用户的 Agent 接入 After Effects 的桥接实现各不相同（如各类开源 `ae-mcp`、ExtendScript socket/文件桥接、`AfterFX.exe -r` 命令行或无 MCP 纯人工）。本仓库全部 111 份 Skill 均采用**供应商中立的通用能力描述**：
    - 只读探测（枚举 `app.effects` 核实插件 `matchName` 与现有合成/图层）；
    - ExtendScript / JSX 执行（优先使用通用 `matchName` 兼容中英文 AE）；
    - 静帧预览导出核验（前奏 / 峰值 / 收尾）；
@@ -215,6 +261,7 @@ git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 - [x] 第一批（v0.1.0）：7 份核心特效 Skills
 - [x] 第二批（v0.2.0）：44 份扩展 Skills（纯原生 / Trapcode / E3D / Stardust / 专精插件）+ 全局插件标注 + 供应商中立 AE MCP 规范
 - [x] 第三批（v0.3.0）：20 份基础/风格化/2D/动效与物理扩展 Skills（全部含精确 B 站 BV 链接）
+- [x] 第四批（v0.4.0）：40 份进阶 E3D/流体/物理/粒子与原生实战 Skills（全部含精确 B 站 BV 链接）
 - [ ] 补全第二批剩余视频的 B 站精确 BV 号链接
 - [ ] 持续扩充更多 AE 教程方向（调色、运镜、转场、文字动效、PV/MAD 包装）
 - [ ] 按需补充纯英文版 `SKILL.en.md` 与通用 `.jsx` 辅助模板片段

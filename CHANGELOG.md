@@ -2,6 +2,21 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.4.0] - 2026-12-24
+
+Added **40** new pixel-verified After Effects tutorial Skills (281 annotated images, all with exact Bilibili BV links), bringing the collection to **111 Skills / 782 annotated images**.
+
+### Added (Batch 4 — 40 Skills)
+- **Pure AE Native (3)**: `ae-book-open-effect`, `ae-film-strip-orbit`, `ae-wine-pour-effect`
+- **Red Giant Trapcode Particular / Form & Optical Flares (6)**: `ae-weapon-particle-glow`, `ae-particle-driven-audio`, `ae-glowing-xmas-tree-particles`, `ae-particle-xmas-tree`, `ae-pingpong-effect`, `ae-flying-tickets-anim`
+- **Element 3D & E3D × Particle / Physics Hybrid (23)**: `ae-magic-card-effect`, `ae-palm-city-effect`, `ae-desk-xmas-tree-converge`, `ae-rhythm-cube-spiral`, `ae-mc-igloo-growth`, `ae-desktop-pc-perspective`, `ae-gold-burst-effect`, `ae-armor-assemble-anim`, `ae-mc-castle-growth`, `ae-ark-p3-classroom`, `ae-tracked-armor-comp`, `ae-soul-gem-effect`, `ae-staircase-growth-anim`, `ae-chromatic-heart-effect`, `ae-time-tunnel-effect`, `ae-crystal-apple-effect`, `ae-compass-underwater-bubbles`, `ae-hanging-film-effect`, `ae-oneclick-film-space`, `ae-face-morph-effect`, `ae-stylized-cup-op`, `ae-ground-growth-anim`, `ae-magic-sword-circle`
+- **Superluminal Stardust (1)**: `ae-film-negative-motion`
+- **Specialty Plugins / Fluid / Physics & Extensions (7)**: `ae-liquid-orbit-effect` (`RealFlow` + E3D), `ae-wine-glass-splash` (`RealFlow 10` + E3D), `ae-spiral-water-flow` (`RealFlow 10` + E3D), `ae-mc-shatter-effect` (`Physic3D`), `ae-flip-title-v3` (`Cut By Mask`), `ae-coin-drop-op` (`Physic3D`), `ae-ground-illusion-spiral` (`BR Projection 1.01` + E3D)
+
+### Highlights
+- Verified all 40 skills via automated QA (`0 errors / 0 warnings`, 281 annotated images).
+- Added exact Bilibili source attribution across all 40 Skills and updated bilingual `README.md` / `README.en.md` to `111 Skills / 782 images`.
+
 ## [v0.3.0] - 2026-12-24
 
 Added **20** new pixel-verified After Effects tutorial Skills (137 annotated images, all with exact Bilibili BV links), bringing the collection to **71 Skills / 501 annotated images**.
