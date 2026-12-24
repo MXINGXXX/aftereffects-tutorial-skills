@@ -1,0 +1,18 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python / temp / media raw artifacts (never commit videos/frames)
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.mkv
+*.m4a
+*.wav
+*.tmp
+*.log
+tmp/
