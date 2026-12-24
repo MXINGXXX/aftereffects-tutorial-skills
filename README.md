@@ -1,8 +1,8 @@
 <div align="center">
 
-# After Effects Tutorial Skills
+# AE九转还魂丹skills · After Effects Tutorial Skills
 
-**面向 AI 智能体与动效创作者的 After Effects 逐帧核验实战 Skills 合集**
+**从老胡（将来会增加更多视频主）的教程中提炼的面向 AI 的丹药**
 
 [简体中文](README.md) · [English](README.en.md)
 
@@ -13,7 +13,9 @@
 
 </div>
 
-本仓库将 B 站优秀 After Effects 教程视频逐帧拆解、原分辨率截帧像素级核对真实 UI 参数，整理成结构化的 **`SKILL.md` + 高清标注参考图**。无论你是人类学习者还是 AI Agent（Claude Code / Codex / ADE / Gemini / Cursor 等），读取任意一份 Skill 即可掌握**效果原理、精确参数、插件依赖标注、无插件替代方案、图层/节点拓扑、易错纠偏与供应商中立的自动化边界**。
+**AE九转还魂丹skills** 是从 **老胡**（B 站 [AE胡老师](https://space.bilibili.com/360442264)，将来会增加更多视频主）的教程中提炼的面向 AI 的丹药。装上这些 Skills 后，AI 就会知道怎样规范操作 AE 的插件和制作效果。
+
+每份 Skill 都经逐帧拆解与原分辨率截帧像素级核对真实 UI 参数，整理成结构化的 **`SKILL.md` + 高清标注参考图**。无论你是人类学习者还是 AI Agent（Claude Code / Codex / ADE / Gemini / Cursor 等），读取任意一份 Skill 即可掌握**效果原理、精确参数、插件依赖标注、无插件替代方案、图层/节点拓扑、易错纠偏与供应商中立的自动化边界**。
 
 > **持续更新中**：现已收录 **51 份逐帧核验实战 Skill（共 364 张高清标注图，5 份附全量 `parameter-sheet.md` 参数表）**，覆盖纯 AE 原生、Red Giant Trapcode 全家桶、Element 3D、Superluminal Stardust 节点粒子、Plexus、Fluxion、BAO Boa、AutoFill、MazeFX 与热门脚本工作流。后续仍会持续补充新视频。
 
@@ -42,11 +44,11 @@
 
 | 领域 / 管线 | 数量 | 代表技能 | 插件要求 |
 | :--- | :-: | :--- | :--- |
-| **纯 AE 原生（零第三方插件 / 可选扩展）** | 10 | `ae-anime-fire`、`ae-cartoon-transition`、`ae-glass-slice-effect`、`ae-bw-impact-flash`、`ae-cartoon-card-character`、`ae-text-trail`、`ae-spiral-film-shatter`、`ae-stylized-audio-spectrum`、`ae-gift-box-fold`、`ae-2027-import-model-anim` | 零第三方插件（或仅可选项） |
-| **Red Giant Trapcode 系列**（Particular / Form / Mir / 3D Stroke / Starglow / EchoSpace / Shine） | 20 | `ae-infinite-fireworks`、`ae-pv-tech-transition`、`ae-mc-text-converge`、`ae-anime-op-light-rays`、`ae-mc-cartoon-map`、`ae-cartoon-bouncy-bg` 等 | 需对应 Trapcode 插件 |
-| **Element 3D 与 E3D × 粒子混合** | 11 | `ae-glass-crack-glow`、`ae-concept-line-motion`、`ae-card-dealing-anim`、`ae-text-space`、`ae-umbrella-page-flip`、`ae-e3d-particle-interaction` 等 | 需 Element 3D（部分叠加 Particular / Deep Glow） |
-| **Superluminal Stardust 节点粒子** | 6 | `ae-split-animation`、`ae-energy-flow`、`ae-flying-film-strip`、`ae-sword-stream-converge`、`ae-watery-anime-eyes`、`ae-fingerprint-transition` | 需 Stardust（节点画布为私有 UI） |
-| **专精插件与第三方脚本** | 5 | `ae-text-string-connect`（Plexus）、`ae-particle-flow`（Fluxion v1.1）、`ae-line-maze`（BAO Boa）、`ae-maze-growth-anim`（MazeFX + AutoFill）、`ae-lyric-morph-motion`（TextExploder + Super Morphings） | 需对应插件/脚本（多附原生替代） |
+| **纯 AE 原生（零第三方插件 / 可选扩展）** | 10 | `ae-anime-fire` · `ae-cartoon-transition` · `ae-glass-slice-effect` · `ae-bw-impact-flash` · `ae-spiral-film-shatter` 等 | 零第三方插件（或仅可选项） |
+| **Red Giant Trapcode 系列**（Particular / Form / Mir / 3D Stroke / Starglow / EchoSpace / Shine） | 20 | `ae-infinite-fireworks` · `ae-pv-tech-transition` · `ae-mc-text-converge` · `ae-anime-op-light-rays` · `ae-mc-cartoon-map` 等 | 需对应 Trapcode 插件 |
+| **Element 3D 与 E3D × 粒子混合** | 11 | `ae-glass-crack-glow` · `ae-concept-line-motion` · `ae-card-dealing-anim` · `ae-umbrella-page-flip` · `ae-e3d-particle-interaction` 等 | 需 Element 3D（部分叠加 Particular / Deep Glow） |
+| **Superluminal Stardust 节点粒子** | 6 | `ae-split-animation` · `ae-energy-flow` · `ae-flying-film-strip` · `ae-sword-stream-converge` · `ae-fingerprint-transition` 等 | 需 Stardust（节点画布为私有 UI） |
+| **专精插件与第三方脚本** | 5 | `ae-text-string-connect`（Plexus） · `ae-particle-flow`（Fluxion v1.1） · `ae-line-maze`（BAO Boa） · `ae-maze-growth-anim`（MazeFX + AutoFill） · `ae-lyric-morph-motion` | 需对应插件/脚本（多附原生替代） |
 
 *(注：部分技能同时涉及 E3D + Particular 或原生 + 可选插件，以上按主要管线归类。每份 `SKILL.md` 顶部均已用醒目标签注明是否依赖第三方插件。)*
 

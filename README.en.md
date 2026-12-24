@@ -1,8 +1,8 @@
 <div align="center">
 
-# After Effects Tutorial Skills
+# AE九转还魂丹skills · After Effects Tutorial Skills
 
-**Pixel-verified Adobe After Effects workflow Skills for AI agents and motion designers**
+**AI-ready elixirs distilled from 老胡 (more creators coming soon) — teaching AI agents to properly operate After Effects plugins and build VFX**
 
 [简体中文](README.md) · [English](README.en.md)
 
@@ -13,7 +13,7 @@
 
 </div>
 
-This repository distills high-signal Adobe After Effects tutorial videos into structured, **pixel-verified `SKILL.md` guides with annotated full-resolution screenshots**. Both human motion designers and AI agents (Claude Code, Codex, ADE, Gemini, Cursor, etc.) can read any Skill to learn the **underlying mechanism, exact UI values, explicit plugin requirements, native fallbacks, layer/node topology, verified corrections, and vendor-neutral automation boundaries**.
+**AE九转还魂丹skills** distills high-signal Adobe After Effects tutorials from **老胡** ([AE胡老师 on Bilibili](https://space.bilibili.com/360442264), with more creators to be added) into AI-ready Skills — so once installed, AI agents know how to properly operate AE plugins and build visual effects.
 
 > **Actively growing**: Now includes **51 pixel-verified Skills (364 annotated images + 5 extended `parameter-sheet.md` files)** covering pure AE native setups, Red Giant Trapcode suite, Element 3D, Superluminal Stardust, Plexus, Fluxion, BAO Boa, AutoFill, MazeFX, and script workflows.
 
