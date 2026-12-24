@@ -2,6 +2,21 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.3.0] - 2026-12-24
+
+Added **20** new pixel-verified After Effects tutorial Skills (137 annotated images, all with exact Bilibili BV links), bringing the collection to **71 Skills / 501 annotated images**.
+
+### Added (Batch 3 — 20 Skills)
+- **Pure AE Native / Core Native (4)**: `ae-cartoon-fire-transition`, `ae-radio-wave-expand`, `ae-text-flip-anim`, `ae-watercolor-line-bg`
+- **Red Giant Trapcode Particular (2)**: `ae-cartoon-star-transition`, `ae-watercolor-ink-flow`
+- **Element 3D & E3D × Particular (7)**: `ae-rhythm-cube-wave`, `ae-candy-rubik-anim`, `ae-cartoon-glass-shatter`, `ae-cartoon-water-petals`, `ae-cartoon-pendulum-balls`, `ae-block-image-transition`, `ae-cartoon-windmill-spin`
+- **Superluminal Stardust (1)**: `ae-coiled-text-flow`
+- **Specialty Plugins / Physics & CEP Extensions (6)**: `ae-stylized-text-collision` (`Physic3D` + `Video Gogh`), `ae-cartoon-rope-text` (`PhysicDesk`), `ae-cartoon-letter-drop` (`PhysicDesk`), `ae-creative-text-anim` (`Newton 4`), `ae-creative-transition-99` (`Transformer` CEP), `ae-cartoon-film-strip` (`BAO Boa`)
+
+### Highlights
+- Corrected key transcription/comment pitfalls (`PhysicDesk` vs "Physical Disk", `Physic3D` vs "Physics 3D", `Transformer` CEP vs "effect plugin", `BAO Boa` vs "Stardust", native `Card Wipe` vs "E3D", `25 fps` AE comp vs `30 fps` recording).
+- Updated bilingual `README.md` and `README.en.md` to `71 Skills / 501 images`.
+
 ## [v0.2.0] - 2026-12-24
 
 Added **44** new pixel-verified After Effects tutorial Skills (316 annotated images + 4 extended `parameter-sheet.md` references), bringing the collection to **51 Skills / 364 annotated images**.

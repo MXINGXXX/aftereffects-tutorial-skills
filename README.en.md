@@ -7,20 +7,21 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-51%20(Growing)-success.svg)](#included-skills)
-[![Reference Images](https://img.shields.io/badge/Annotated%20Images-364-orange.svg)](#included-skills)
+[![Skills Count](https://img.shields.io/badge/Skills-71%20(Growing)-success.svg)](#included-skills)
+[![Reference Images](https://img.shields.io/badge/Annotated%20Images-501-orange.svg)](#included-skills)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
 </div>
 
 **AE九转还魂丹skills** distills high-signal Adobe After Effects tutorials from **老胡** ([AE胡老师 on Bilibili](https://space.bilibili.com/360442264), with more creators to be added) into AI-ready Skills — so once installed, AI agents know how to properly operate AE plugins and build visual effects.
 
-> **Actively growing**: Now includes **51 pixel-verified Skills (364 annotated images + 5 extended `parameter-sheet.md` files)** covering pure AE native setups, Red Giant Trapcode suite, Element 3D, Superluminal Stardust, Plexus, Fluxion, BAO Boa, AutoFill, MazeFX, and script workflows.
+> **Actively growing**: Now includes **71 pixel-verified Skills (501 annotated images + 5 extended `parameter-sheet.md` files)** covering pure AE native setups, Red Giant Trapcode suite, Element 3D, Superluminal Stardust, PhysicDesk/Physic3D, Newton 4, Transformer CEP, Plexus, Fluxion, BAO Boa, AutoFill, MazeFX, and script workflows.
 
 ---
 
 ## Highlights
 
+- **v0.3.0 (2026-12-24)**: Added **20** new Skills (137 annotated images, all with exact Bilibili BV links) focused on core native, stylized, 2D motion, and physics/CEP extension workflows (`PhysicDesk`, `Physic3D`, `Newton 4`, `Transformer`). Total: **71 Skills / 501 images**.
 - **v0.2.0 (2026-12-24)**: Added **44** new Skills (316 annotated images + 4 parameter sheets); added explicit **`[需插件 / Plugin]` / `[纯 AE 原生 / Native]`** badges across all **51** Skills; normalized **vendor-neutral AE MCP guidance** (no hardcoded MCP tool names; `ok-use → computer use → template/manual` three-tier GUI fallback).
 - **v0.1.0 (2026-12-24)**: Initial release with **7** core VFX Skills (48 annotated images + 1 parameter sheet).
 
@@ -92,6 +93,32 @@
 | 49 | [`ae-line-maze`](skills/ae-line-maze/SKILL.md) | `BAO Boa` | Isometric arrow line maze along orthogonal paths | **Plugin** · BAO Boa (附原生替代) | [Creator](https://space.bilibili.com/360442264) | `05:30` | 6 |
 | 50 | [`ae-maze-growth-anim`](skills/ae-maze-growth-anim/SKILL.md) | `AutoFill/MazeFX` | Dual-layer circuit maze growth (mazeFX + AutoFill) | **Plugin/Script** · mazeFX · AutoFill v1.1.5 | [Creator](https://space.bilibili.com/360442264) | `07:12` | 8 |
 | 51 | [`ae-lyric-morph-motion`](skills/ae-lyric-morph-motion/SKILL.md) | `Scripts` | Lyric typography morph & trails (TextExploder + Super Morphings) | **Script** · TextExploder · Super Morphings 1.0.2 | [Creator](https://space.bilibili.com/360442264) | `04:16` | 6 |
+
+
+### Batch 3 · v0.3.0 (20 Native / Stylized / 2D / Motion & Physics Skills)
+
+| # | Skill | Category | Summary | Plugins Required | Source | Length | Images |
+| :-: | :--- | :-: | :--- | :--- | :-: | :-: | :-: |
+| 52 | [`ae-cartoon-fire-transition`](skills/ae-cartoon-fire-transition/SKILL.md) | `Core Native` | Roughen-edge circle + inverted-Alpha offset fire ring transition | **Core Native** · Deep Glow (opt) | [BV1rzUyzNEZV](https://www.bilibili.com/video/BV1rzUyzNEZV/) | `02:33` | 6 |
+| 53 | [`ae-stylized-text-collision`](skills/ae-stylized-text-collision/SKILL.md) | `Physics / 3D` | Split-letter 3D rigid-body collision & painterly Video Gogh look | **Ext/Plugin** · Physic3D (AE 2026.3+) · Video Gogh | [BV1uJUkzgE6y](https://www.bilibili.com/video/BV1uJUkzgE6y/) | `06:36` | 8 |
+| 54 | [`ae-cartoon-rope-text`](skills/ae-cartoon-rope-text/SKILL.md) | `Physics / Text` | Elastic rope-hung cartoon text physics simulation | **Extension** · PhysicDesk v2.4.440 | [BV1z7UrzQEh7](https://www.bilibili.com/video/BV1z7UrzQEh7/) | `03:22` | 6 |
+| 55 | [`ae-rhythm-cube-wave`](skills/ae-rhythm-cube-wave/SKILL.md) | `Element 3D` | Rhythm-game chrome 3D cube grid with noise wave | **Plugin** · Element 3D (2.2.3) | [BV1YzUozXEpP](https://www.bilibili.com/video/BV1YzUozXEpP/) | `02:54` | 6 |
+| 56 | [`ae-candy-rubik-anim`](skills/ae-candy-rubik-anim/SKILL.md) | `Element 3D` | Candy-style hollow-edge 3×1×3 Rubik cube animation | **Plugin** · Element 3D (2.2.3) | [BV1ebUrz5Ett](https://www.bilibili.com/video/BV1ebUrz5Ett/) | `03:39` | 6 |
+| 57 | [`ae-coiled-text-flow`](skills/ae-coiled-text-flow/SKILL.md) | `Stardust` | Light-path deformed 3D interlaced text ribbons | **Plugin** · Superluminal Stardust | [BV1saUYzgEMY](https://www.bilibili.com/video/BV1saUYzgEMY/) | `06:01` | 7 |
+| 58 | [`ae-creative-transition-99`](skills/ae-creative-transition-99/SKILL.md) | `CEP Ext` | Origami pigeon 3D flip transition (Extended preset) | **Extension** · Transformer CEP | [BV1mmmUzHEkZ](https://www.bilibili.com/video/BV1mmmUzHEkZ/) | `01:44` | 6 |
+| 59 | [`ae-cartoon-glass-shatter`](skills/ae-cartoon-glass-shatter/SKILL.md) | `Element 3D` | Radial purple-refraction cartoon glass shatter | **Plugin** · Element 3D · Motion Design | [BV1DRCXztEDG](https://www.bilibili.com/video/BV1DRCXztEDG/) | `02:54` | 7 |
+| 60 | [`ae-cartoon-water-petals`](skills/ae-cartoon-water-petals/SKILL.md) | `E3D + Native` | Cartoon water surface 3D petal reflection & native Caustics | **Plugin+Native** · Element 3D + AE Caustics | [BV1UNC2zqE6E](https://www.bilibili.com/video/BV1UNC2zqE6E/) | `06:02` | 7 |
+| 61 | [`ae-cartoon-pendulum-balls`](skills/ae-cartoon-pendulum-balls/SKILL.md) | `Element 3D` | 4-color starry glass Newton pendulum cradle loop | **Plugin** · Element 3D (2.2) | [BV1NRC2zNEph](https://www.bilibili.com/video/BV1NRC2zNEph/) | `10:34` | 8 |
+| 62 | [`ae-cartoon-letter-drop`](skills/ae-cartoon-letter-drop/SKILL.md) | `Physics / Text` | Cartoon question-mark letter line-emitter drop | **Extension** · PhysicDesk v2.4.440 | [BV1KSCWzuERc](https://www.bilibili.com/video/BV1KSCWzuERc/) | `03:10` | 7 |
+| 63 | [`ae-creative-text-anim`](skills/ae-creative-text-anim/SKILL.md) | `Physics / Text` | 3D wind-up split text, matte growth & Newton 4 collapse | **Plugin+Native** · Newton 4 + AE Native | [BV1U5CEzoEsa](https://www.bilibili.com/video/BV1U5CEzoEsa/) | `09:32` | 8 |
+| 64 | [`ae-text-flip-anim`](skills/ae-text-flip-anim/SKILL.md) | `Native / Text` | Dual-sided Card Wipe text flip & RGB stroke echo trail | **Native** · AE Native (Card Wipe) | [BV13bC7zbEV9](https://www.bilibili.com/video/BV13bC7zbEV9/) | `06:55` | 7 |
+| 65 | [`ae-cartoon-film-strip`](skills/ae-cartoon-film-strip/SKILL.md) | `BAO Boa` | Twisted pastel-spotted 3D film strip with hard white shadow | **Plugin** · BAO Boa | [BV1roCYzsEi5](https://www.bilibili.com/video/BV1roCYzsEi5/) | `05:39` | 7 |
+| 66 | [`ae-radio-wave-expand`](skills/ae-radio-wave-expand/SKILL.md) | `Core Native` | Radio Waves expansion + Colorama + dual-layer luma matte | **Core Native** · Deep Glow (opt) | [BV15DCFznErd](https://www.bilibili.com/video/BV15DCFznErd/) | `04:58` | 6 |
+| 67 | [`ae-watercolor-ink-flow`](skills/ae-watercolor-ink-flow/SKILL.md) | `Particular` | Multi-system watercolor ink ribbon trail & time-sampling tint | **Plugin** · Trapcode Particular | [BV1qekkzMEgG](https://www.bilibili.com/video/BV1qekkzMEgG/) | `06:19` | 8 |
+| 68 | [`ae-block-image-transition`](skills/ae-block-image-transition/SKILL.md) | `Element 3D` | Auto-traced grid extruded Z-array block fly-through transition | **Plugin** · Element 3D | [BV1g71vzmEoG](https://www.bilibili.com/video/BV1g71vzmEoG/) | `03:53` | 6 |
+| 69 | [`ae-cartoon-windmill-spin`](skills/ae-cartoon-windmill-spin/SKILL.md) | `E3D + Particular` | Bent 4-blade cartoon pinwheel array & blowing leaf particles | **Plugin** · Element 3D · Particular | [BV1x71QzQE7b](https://www.bilibili.com/video/BV1x71QzQE7b/) | `06:55` | 8 |
+| 70 | [`ae-cartoon-star-transition`](skills/ae-cartoon-star-transition/SKILL.md) | `Particular` | 4-point cartoon star sprite gradient transition with white outline | **Plugin** · Trapcode Particular + AE Native | [BV1Voy6zaEwg](https://www.bilibili.com/video/BV1Voy6zaEwg/) | `04:15` | 7 |
+| 71 | [`ae-watercolor-line-bg`](skills/ae-watercolor-line-bg/SKILL.md) | `Native / BG` | 7-step pure native stretched-fractal watercolor stripe background | **Native** · AE Native | [BV18GyozqEAs](https://www.bilibili.com/video/BV18GyozqEAs/) | `03:35` | 6 |
 
 ---
 
