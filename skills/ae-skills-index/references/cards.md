@@ -40,4 +40,3 @@
 | --- | --- | --- |
 | [书群先聚成人像剪影，再向外翻滚](../../ae-stylized-scene-v1/SKILL.md) | 先定剪影落点，再分配散开方向 | E3D / GLB |
 | [翻动的纸页展开成伞，星点落下](../../ae-umbrella-page-flip/SKILL.md) | 单页共用折轴错时展开，星点另发射 | E3D / GLB · Particular |
-| [书本打开、绕书脊翻页](../../ae-book-open-effect/SKILL.md) | 存档画面为三维卡牌，无法据此确认原片翻页步骤 | 待复核 |

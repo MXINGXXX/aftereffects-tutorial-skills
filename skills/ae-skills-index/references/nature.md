@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | [螺旋金线绕成圣诞树](../../ae-glowing-xmas-tree-particles/SKILL.md) | 点光绕锥上升，静止粒子保留轨迹 | JSX · Particular |
 | [树枝逐层长出，脚下点阵起涟漪](../../ae-particle-xmas-tree/SKILL.md) | 树冠的往返轨迹与地面高度图分开 | JSX · Particular + Form |
-| [实拍桌面上，挂饰旋聚成树](../../ae-desk-xmas-tree-converge/SKILL.md) | 树形采样与顶星分开，先对齐桌面机位 | E3D / GLB · Form · 原片用 Starglow |
+| [实拍桌面上，挂饰旋聚成树](../../ae-desk-xmas-tree-converge/SKILL.md) | 树形采样与顶星分开，先对齐桌面机位 | E3D + Form，或预排 GLB · 原片用 Starglow |
 
 ## 气泡、水流与酒液 · Bubbles / liquid / splash
 
@@ -32,4 +32,3 @@
 | [水柱绕剑螺旋上升](../../ae-spiral-water-flow/SKILL.md) | 剑身与水体分层，单独补折射和遮挡 | E3D / GLB · 水体另渲，原片用 RealFlow |
 | [酒杯倾斜，红酒越过杯沿飞溅](../../ae-wine-glass-splash/SKILL.md) | 对齐杯体运动和液面模拟的起始帧 | E3D / GLB · 酒液另渲，原片用 RealFlow |
 | [三只酒杯环转，红白黑硬边](../../ae-stylized-cup-op/SKILL.md) | 分通道提取玻璃高光与酒液色块 | E3D / GLB |
-| [卡通倒酒、杯中液面升高](../../ae-wine-pour-effect/SKILL.md) | 存档画面是流体面板里的酒杯塔，无法确认旧稿步骤 | 待复核 |

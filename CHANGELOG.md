@@ -2,6 +2,13 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.8.0] - 2026-12-31
+
+- Added [shot planning](skills/ae-shot-standard/SKILL.md) and six companion skills for shake, glow, motion curves, transitions, retiming and trails. The guides explain when to try a dedicated plug-in, how to keep keyframes editable and what to check on screen.
+- Connected the [effect finder](skills/ae-skills-index/SKILL.md) to the new guides. Both READMEs now use one continuous directory with matching titles, tool information and links to scripts or models.
+- Removed `ae-book-open-effect` and `ae-wine-pour-effect` from the distribution and lookup tables because their illustrations showed different workflows. Users upgrading by copying files can remove those two old folders separately.
+- This release includes 157 skills: 149 illustrated tutorials, seven production guides and one index. The 79 JSX examples and 147 GLBs are unchanged.
+
 ## [v0.7.1] - 2026-12-28
 
 - Added [ae-skills-index](skills/ae-skills-index/SKILL.md), a standalone entry point for all 151 tutorials. Six visual lookup tables link to the guides and distinguish built-in JSX examples, plug-in requirements and Element 3D / GLB workflows.

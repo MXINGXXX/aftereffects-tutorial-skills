@@ -14,6 +14,12 @@ skills/
     └── references/               # Optional: extended parameter sheets, expression snippets
 ```
 
+## Directory / 目录维护
+
+- Keep one continuous table in each README. Use the same order and links in both languages. Put release history in `CHANGELOG.md`.
+- Add each tutorial to one lookup table in `skills/ae-skills-index/references/`. Check its source, illustrations and dependencies before publishing. Keep working drafts outside `skills/`.
+- The index and production guides are standalone skills. The video attribution and figure requirements below apply to tutorials.
+
 ## Quality Checklist / 收录前检查
 
 - [ ] `SKILL.md` starts with valid YAML frontmatter (`name` matches folder name, `description` includes both Chinese and English trigger keywords).
