@@ -1,24 +1,48 @@
-# AE九转还魂丹skills
+<div align="center"><a name="start"></a>
 
-简体中文 · [English](README.en.md)　｜　[下载 v0.8.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/archive/refs/tags/v0.8.0.zip) · [选效索引](skills/ae-skills-index/SKILL.md) · [脚本预览](SCRIPTED.md) · [更新记录](CHANGELOG.md)
+# AE九转还魂丹skills<br><sub>After Effects Tutorial Skills</sub>
 
-面向 AI 智能体的 **After Effects 技能库**。从文字动画和转场，到 Trapcode Particular（P 粒子）、Form 和三维合成，按画面查找教程，按制作规范选择插件、调整曲线和检查成片。
+**从 [AE胡老师](https://space.bilibili.com/360442264) 的教程中提炼的 AI 动效技能库**
 
-[![Particular 五线流光：亮线沿弧线延伸，彩色符号随后飞过](skills/ae-light-streak-wind/images/script-preview.jpg)](skills/ae-light-streak-wind/SKILL.md)
+**简体中文** &nbsp;·&nbsp; [English](README.en.md)
 
-## 快速开始
+<p align="center">
+<a href="#技能目录"><img src="docs/readme/badge-skills.png" alt="157 份技能" height="20"></a>
+<a href="skills/ae-skills-index/SKILL.md"><img src="docs/readme/badge-figures.png" alt="1,206 张教程配图" height="20"></a>
+<a href="https://space.bilibili.com/360442264"><img src="docs/readme/badge-source.png" alt="B 站 · AE胡老师" height="20"></a>
+<a href="SCRIPTED.md"><img src="docs/readme/badge-jsx.png" alt="79 个 JSX 示例" height="20"></a>
+<a href="skills/ae-skills-index/references/models.md"><img src="docs/readme/badge-glb.png" alt="147 个 GLB 模型" height="20"></a>
+<a href="LICENSE"><img src="docs/readme/badge-license.png" alt="CC BY-NC-SA 4.0" height="20"></a>
+</p>
 
-把 `skills/` 下的文件夹并排复制到 Adero、Claude Code、Codex 或 Cursor 的技能目录，保留各自的子目录。也可以直接让智能体读取 [画面制作规范](skills/ae-shot-standard/SKILL.md) 和 [选效索引](skills/ae-skills-index/SKILL.md)。实际操作 AE 时可用任意兼容接口。
+[**下载 ZIP**](https://github.com/MXINGXXX/aftereffects-tutorial-skills/archive/refs/tags/v0.8.0.zip) &nbsp;·&nbsp; [安装与使用](#安装与使用) &nbsp;·&nbsp; [画面规范](skills/ae-shot-standard/SKILL.md) &emsp;&emsp;&emsp; [选效索引](skills/ae-skills-index/SKILL.md) &nbsp;·&nbsp; [脚本预览](SCRIPTED.md) &nbsp;·&nbsp; [完整目录](#技能目录)
 
-> 让蓝色光带从人物背后绕到身前，经过袖口时别穿帮。只让光带发光，保留原来的运镜和字幕。
+<p align="center">
+<a href="skills/ae-skills-index/references/type.md"><img width="32%" src="docs/readme/type.png" alt="文字与标志"></a>
+<a href="skills/ae-skills-index/references/trails.md"><img width="32%" src="docs/readme/trails.png" alt="冲击与轨迹"></a>
+<a href="skills/ae-skills-index/references/graphics.md"><img width="32%" src="docs/readme/graphics.png" alt="转场与图形"></a><br>
+<a href="skills/ae-skills-index/references/cards.md"><img width="32%" src="docs/readme/cards.png" alt="卡牌与运镜"></a>
+<a href="skills/ae-skills-index/references/nature.md"><img width="32%" src="docs/readme/nature.png" alt="自然与流体"></a>
+<a href="skills/ae-skills-index/references/models.md"><img width="32%" src="docs/readme/models.png" alt="模型与合成"></a>
+</p>
 
-这个镜头可以组合 [光带轨迹](skills/ae-light-streak-wind/SKILL.md)、[前后遮挡](skills/ae-e3d-particle-interaction/SKILL.md) 和 [辉光控制](skills/ae-glow-design/SKILL.md)。三维主体可以用 Element 3D（E3D）制作，也可以导入 Blender 导出的 GLB。Particular 在独立图层上控制光带的发射和拖尾。
+</div>
+
+## 安装与使用
+
+解压后，把 `skills/` 下的文件夹复制到 Adero、Claude Code、Codex 或 Cursor 的技能目录，保留子目录。也可以让智能体直接读取 `skills/ae-shot-standard/SKILL.md`，再按画面查找教程。支持不同的 AE MCP 和脚本接口。
+
+**试一句**
+
+> 让金色刀光跟着刃口走，击中时从接触点震出一圈。保留原运镜，字幕别动。
+
+[沿刃拖尾](skills/ae-weapon-particle-glow/SKILL.md) 用 Trapcode Particular（P 粒子）跟随刃口，[冲击环](skills/ae-radio-wave-expand/SKILL.md) 从命中点扩散，[震动](skills/ae-shake-design/SKILL.md) 只作用于字幕下方的场景。
 
 ## 技能目录
 
-**157 份技能** · 1 份选效索引 · 7 份画面规范 · 149 份图解教程
+**1 份选效索引**　·　**7 份画面规范**　·　**149 份图解教程**　·　[v0.8.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.8.0)
 
-点击名称阅读。带 **JSX** 的条目列出示例脚本所需工具，**GLB** 链接到模型目录。原片做法和可选插件见各篇正文。
+点名称读步骤，点 **JSX** 看脚本，点 **GLB** 取模型。脚本行标注示例依赖。三维模型可用 Element 3D 制作或从 Blender 导入 GLB，Particular 在独立图层上控制粒子。
 
 | # | 技能 | 主要工具或方法 | 附件 |
 | ---: | --- | --- | :---: |
@@ -185,3 +209,5 @@
 已获 [AE胡老师](https://space.bilibili.com/360442264) 授权，将部分公开教程整理为 Skills，供非营利分享。Gemini Helium 与 GPT-6.3 Astra 参与整理和核验。
 
 原创文档采用 [CC BY-NC-SA 4.0](LICENSE)。原视频及第三方素材的权利归各自权利人，授权不含商业使用或原视频转载。
+
+[↑ 返回顶部](#start) · [更新记录](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [反馈问题](https://github.com/MXINGXXX/aftereffects-tutorial-skills/issues)

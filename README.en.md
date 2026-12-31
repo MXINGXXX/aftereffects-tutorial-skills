@@ -1,24 +1,48 @@
-# After Effects Skills for AI Agents
+<div align="center"><a name="start"></a>
 
-[简体中文](README.md) · English　｜　[Download v0.8.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/archive/refs/tags/v0.8.0.zip) · [Effect finder](skills/ae-skills-index/SKILL.md) · [Script previews](SCRIPTED.md) · [Changelog](CHANGELOG.md)
+# AE九转还魂丹skills<br><sub>After Effects Tutorial Skills</sub>
 
-Find a technique by describing the shot. The guides cover typography, transitions, particle effects with Trapcode Particular and Form, and 3D compositing. Each tutorial includes illustrated steps in Simplified Chinese.
+**A motion design handbook for AI agents, based on tutorials by [AE胡老师](https://space.bilibili.com/360442264)**
 
-[![A Particular light trail unfolds along a curve as colored shapes follow it](skills/ae-light-streak-wind/images/script-preview.jpg)](skills/ae-light-streak-wind/SKILL.md)
+[简体中文](README.md) &nbsp;·&nbsp; **English**
+
+<p align="center">
+<a href="#skill-directory"><img src="docs/readme/badge-skills.png" alt="157 skills" height="20"></a>
+<a href="skills/ae-skills-index/SKILL.md"><img src="docs/readme/badge-figures.png" alt="1,206 tutorial images" height="20"></a>
+<a href="https://space.bilibili.com/360442264"><img src="docs/readme/badge-source.png" alt="AE胡老师 on Bilibili" height="20"></a>
+<a href="SCRIPTED.md"><img src="docs/readme/badge-jsx.png" alt="79 JSX examples" height="20"></a>
+<a href="skills/ae-skills-index/references/models.md"><img src="docs/readme/badge-glb.png" alt="147 GLB models" height="20"></a>
+<a href="LICENSE"><img src="docs/readme/badge-license.png" alt="CC BY-NC-SA 4.0" height="20"></a>
+</p>
+
+[**Download ZIP**](https://github.com/MXINGXXX/aftereffects-tutorial-skills/archive/refs/tags/v0.8.0.zip) &nbsp;·&nbsp; [Install](#quick-start) &nbsp;·&nbsp; [Shot planning](skills/ae-shot-standard/SKILL.md) &emsp;&emsp;&emsp; [Effect finder](skills/ae-skills-index/SKILL.md) &nbsp;·&nbsp; [JSX previews](SCRIPTED.md) &nbsp;·&nbsp; [Directory](#skill-directory)
+
+<p align="center">
+<a href="skills/ae-skills-index/references/type.md"><img width="32%" src="docs/readme/type.png" alt="Type and logos"></a>
+<a href="skills/ae-skills-index/references/trails.md"><img width="32%" src="docs/readme/trails.png" alt="Impact and trails"></a>
+<a href="skills/ae-skills-index/references/graphics.md"><img width="32%" src="docs/readme/graphics.png" alt="Transitions and graphics"></a><br>
+<a href="skills/ae-skills-index/references/cards.md"><img width="32%" src="docs/readme/cards.png" alt="Cards and camera moves"></a>
+<a href="skills/ae-skills-index/references/nature.md"><img width="32%" src="docs/readme/nature.png" alt="Nature and fluids"></a>
+<a href="skills/ae-skills-index/references/models.md"><img width="32%" src="docs/readme/models.png" alt="3D models and compositing"></a>
+</p>
+
+</div>
 
 ## Quick start
 
-Copy the folders inside `skills/` side by side into the skills directory for Adero, Claude Code, Codex or Cursor. Keep their contents intact. You can also point your agent directly to [Shot planning](skills/ae-shot-standard/SKILL.md) and the [Effect finder](skills/ae-skills-index/SKILL.md). Use any compatible interface to control After Effects.
+Unzip the download and copy the folders inside `skills/` into your agent’s skill directory, keeping each folder intact. In Adero, Claude Code, Codex or Cursor, you can also point your agent directly to `skills/ae-shot-standard/SKILL.md`. The guides are in Simplified Chinese and work with different AE scripting and MCP interfaces.
 
-> Wrap a blue light trail around a person. Have it pass behind the sleeve and emerge in front. Make only the trail glow. Keep the camera move and subtitles intact.
+**Try this prompt**
 
-Combine [motion paths](skills/ae-light-streak-wind/SKILL.md), [depth occlusion](skills/ae-e3d-particle-interaction/SKILL.md) and [glow](skills/ae-glow-design/SKILL.md). For a 3D subject, use Element 3D (E3D) or import a GLB from Blender. Control particle emission and trails on a separate Particular layer.
+> Give the blade a golden trail. On impact, send a ring out from the contact point. Keep the camera move and leave the subtitles steady.
+
+Use Trapcode Particular for the [blade trail](skills/ae-weapon-particle-glow/SKILL.md), start the [shockwave](skills/ae-radio-wave-expand/SKILL.md) at the point of contact, and apply [shake](skills/ae-shake-design/SKILL.md) only to the scene beneath the subtitles.
 
 ## Skill directory
 
-**157 skills** · 1 effect finder · 7 production guides · 149 illustrated tutorials
+**1 effect finder**　·　**7 production guides**　·　**149 illustrated tutorials**　·　[v0.8.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.8.0)
 
-Select a title to open the skill. For **JSX** entries, the tools column lists the script requirements. **GLB** links open the model folders. Each guide explains the original workflow and optional plug-ins.
+Open a title for instructions, **JSX** for the script or **GLB** for the models. Script rows list the example’s requirements. Build geometry in Element 3D or import a GLB from Blender. Particular controls the particles on a separate layer.
 
 | # | Skill | Main tools or method | Files |
 | ---: | --- | --- | :---: |
@@ -185,3 +209,5 @@ Select a title to open the skill. For **JSX** entries, the tools column lists th
 [AE胡老师](https://space.bilibili.com/360442264) authorized the non-commercial publication of skills based on selected public tutorials. Gemini Helium and GPT-6.3 Astra assisted with preparation and review.
 
 Original documentation is licensed under [CC BY-NC-SA 4.0](LICENSE). The original videos and third-party assets belong to their respective owners. Permission does not extend to commercial use or redistribution of the videos.
+
+[↑ Back to top](#start) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Report an issue](https://github.com/MXINGXXX/aftereffects-tutorial-skills/issues)
